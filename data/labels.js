@@ -1,4 +1,3 @@
-/* 保留網站組既有名稱與分組，D版補上新類型及商品簡稱。 */
 window.SITE_LABELS = {
   "groups": [
     "音訊",
@@ -139,6 +138,198 @@ window.SITE_LABELS = {
     "electronic_08ceeb5efa44fe": {
       "name": "數位攝影機",
       "group": "攝影"
+    },
+    "electronic_69f04466e277cf": {
+      "name": "電視聲霸",
+      "group": "居家音響"
+    },
+    "electronic_7cb11fce545172": {
+      "name": "藍光播放機",
+      "group": "影音娛樂"
+    },
+    "electronic_b234e7f1e5b60e": {
+      "name": "可攜式CD播放器",
+      "group": "隨身音樂"
+    },
+    "electronic_f62ee804946ebe": {
+      "name": "數位相框",
+      "group": "攝影"
+    },
+    "electronic_c333c61f3246b6": {
+      "name": "隨身相片印表機",
+      "group": "攝影"
+    },
+    "electronic_94c039046cfd33": {
+      "name": "防災氣象收音機",
+      "group": "防災通訊"
+    },
+    "electronic_027f743f05c00d": {
+      "name": "不斷電系統UPS",
+      "group": "電源設備"
+    },
+    "electronic_6736becbbc7bf0": {
+      "name": "MP3音樂播放器",
+      "group": "隨身音樂"
+    },
+    "electronic_f37c8b9a974d66": {
+      "name": "繪圖板",
+      "group": "電腦周邊"
+    },
+    "electronic_6acebc03cc0c36": {
+      "name": "網路交換器",
+      "group": "網路設備"
+    },
+    "electronic_0d5cc9cfb4f095": {
+      "name": "外接SSD",
+      "group": "資料儲存"
+    },
+    "electronic_11565efbc2f26b": {
+      "name": "網路儲存NAS",
+      "group": "資料儲存"
+    },
+    "electronic_e60af703dfb05d": {
+      "name": "電腦喇叭",
+      "group": "電腦周邊"
+    },
+    "electronic_6e96bcbcecc690": {
+      "name": "USB集線器",
+      "group": "電腦周邊"
+    },
+    "electronic_33528b1c2080ca": {
+      "name": "外接光碟機",
+      "group": "資料儲存"
+    },
+    "electronic_acd00a57d599d3": {
+      "name": "AV環繞擴大機",
+      "group": "居家音響"
+    },
+    "electronic_a1447697714430": {
+      "name": "書架喇叭",
+      "group": "居家音響"
+    },
+    "electronic_1f5450c3ef43f5": {
+      "name": "手提CD收錄音機",
+      "group": "隨身音樂"
+    },
+    "electronic_c67b0b34d961d3": {
+      "name": "液晶電視",
+      "group": "影音設備"
+    },
+    "electronic_4681a2d4a9d39c": {
+      "name": "延長線插座",
+      "group": "電源設備"
+    },
+    "electronic_496d733bd4d1ac": {
+      "name": "MicroSD記憶卡",
+      "group": "資料儲存"
+    },
+    "electronic_4f56aaef5d19e8": {
+      "name": "雙筒望遠鏡",
+      "group": "光學設備"
+    },
+    "electronic_1f5016818fe383": {
+      "name": "記憶卡讀卡機",
+      "group": "資料儲存"
+    },
+    "electronic_5885c41c3fd292": {
+      "name": "拍立得相機",
+      "group": "攝影設備"
+    },
+    "electronic_67388b66874a9c": {
+      "name": "筆電擴充底座",
+      "group": "電腦周邊"
+    },
+    "electronic_f5ea1f4e6e27bc": {
+      "name": "倒車攝影機",
+      "group": "車用電子"
+    },
+    "electronic_4fb2e7362168ac": {
+      "name": "車用音響主機",
+      "group": "車用電子"
+    },
+    "electronic_ce4c2fa7ea2ae8": {
+      "name": "USB無線網卡",
+      "group": "網路設備"
+    },
+    "electronic_d4a0168c32c922": {
+      "name": "內接SSD",
+      "group": "電腦零組件"
+    },
+    "electronic_3cf02890a88f90": {
+      "name": "WiFi訊號延伸器",
+      "group": "網路設備"
+    },
+    "electronic_d07a2b928dd5a7": {
+      "name": "時鐘收音機",
+      "group": "居家音響"
+    },
+    "electronic_5b429f0b397526": {
+      "name": "運動攝影機",
+      "group": "攝影設備"
+    },
+    "electronic_09a8b609382011": {
+      "name": "物品追蹤器",
+      "group": "定位設備"
+    },
+    "electronic_f81a0df7fc4073": {
+      "name": "電腦記憶體RAM",
+      "group": "電腦零組件"
+    },
+    "electronic_a10aad0248b213": {
+      "name": "攝影補光燈",
+      "group": "攝影設備"
+    },
+    "electronic_6c5fd79f957ae6": {
+      "name": "數位單眼相機",
+      "group": "攝影設備"
+    },
+    "electronic_6000d4c3c0f0d5": {
+      "name": "可攜式DVD播放器",
+      "group": "影音設備"
+    },
+    "electronic_61f8f0f1c48120": {
+      "name": "KVM切換器",
+      "group": "電腦周邊"
+    },
+    "electronic_a3a57b1aa7dc25": {
+      "name": "筆電散熱墊",
+      "group": "電腦周邊"
+    },
+    "electronic_674b6e5a62d24b": {
+      "name": "中央處理器CPU",
+      "group": "電腦零組件"
+    },
+    "electronic_eb3f8ca1d58be0": {
+      "name": "FM音訊發射器",
+      "group": "隨身音樂"
+    },
+    "electronic_867959e820ddf9": {
+      "name": "顯示卡",
+      "group": "電腦零組件"
+    },
+    "electronic_c2aeba76d5e027": {
+      "name": "車用同軸喇叭",
+      "group": "車用電子"
+    },
+    "electronic_4dc5079dc91404": {
+      "name": "桌上型電腦機殼",
+      "group": "電腦周邊"
+    },
+    "electronic_a011f22fe923da": {
+      "name": "主機板",
+      "group": "電腦周邊"
+    },
+    "electronic_fea42d425e153a": {
+      "name": "電腦電源供應器",
+      "group": "電腦周邊"
+    },
+    "electronic_ffee82e55fd762": {
+      "name": "外接音效卡",
+      "group": "音訊"
+    },
+    "electronic_32655907cdbec6": {
+      "name": "數據機",
+      "group": "電腦周邊"
     }
   },
   "products": {
