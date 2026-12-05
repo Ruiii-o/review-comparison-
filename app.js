@@ -35,6 +35,17 @@
   }
   function $(id) { return document.getElementById(id); }
 
+  // ---------- 整體評價（data/overall_labels.js，可省略） ----------
+  // 只給「沒標到任何比較面向」的評論用；不計入面向圖表
+  var OVERALL = (window.SITE_OVERALL_LABELS && window.SITE_OVERALL_LABELS.labels) || {};
+  var OVERALL_METHOD = { read: 'AI 逐則閱讀全文判斷', auto: '星等與文字方向一致（已抽查）' };
+  function overallOf(id) {
+    var o = OVERALL[id];
+    if (!o) return null;
+    var sent = findKey(SENTS, o[0]);
+    return sent ? { sent: sent, method: o[1] } : null;
+  }
+
   // ---------- 1. 讀資料並整理 ----------
   var raw = window.SITE_DATA;
   if (!raw || !raw.products || !raw.reviews || !raw.analysis) {
@@ -519,8 +530,14 @@
     if (r.productId !== state.a && r.productId !== state.b) return false;
     if (f.product !== 'all' && r.productId !== f.product) return false;
     if (f.aspect === 'all' && f.sent === 'all') return true;
+    var tags = tagsByReview[r.id] || [];
+    // 沒標到面向的評論：只在「全部面向」時用整體評價篩選
+    if (!tags.length) {
+      var o = overallOf(r.id);
+      return f.aspect === 'all' && !!o && o.sent === f.sent;
+    }
     // 同一個標籤要同時符合面向和評價
-    return (tagsByReview[r.id] || []).some(function (t) {
+    return tags.some(function (t) {
       return (f.aspect === 'all' || t.aspect === f.aspect) && (f.sent === 'all' || t.sent === f.sent);
     });
   }
@@ -551,13 +568,18 @@
     }
     $('review-list').innerHTML = list.map(function (r) {
       var tags = tagsByReview[r.id] || [];
+      var overall = tags.length ? null : overallOf(r.id);
       var tagHtml = tags.length ? tags.map(function (t) {
         return '<span class="tag tag-' + t.sent + '">' + esc(labelOf(ASPECTS, t.aspect)) + ' ' + esc(labelOf(SENTS, t.sent)) + '</span>';
-      }).join('') : '<span class="tag tag-none">沒標到比較的面向</span>';
+      }).join('') : overall
+        ? '<span class="tag tag-overall tag-overall-' + overall.sent + '">整體' + esc(labelOf(SENTS, overall.sent)) + '</span><span class="tag-overall-note">（未提及比較面向，不計入圖表）</span>'
+        : '<span class="tag tag-none">沒標到比較的面向</span>';
       var statusRows = statusesByReview[r.id] || [];
-      var statusHtml = statusRows.length ? '<details class="status-box"><summary>分析來源</summary>' + statusRows.map(function(s) {
+      var statusLines = statusRows.map(function(s) {
         return '<div class="status-line">' + esc(labelOf(ASPECTS,s.aspect)) + '：' + esc(s.provenance || s.status) + (s.review_notes && s.review_notes.length ? '；待確認：' + esc(s.review_notes.join('；')) : '') + '</div>';
-      }).join('') + '</details>' : '';
+      });
+      if (overall) statusLines.push('<div class="status-line">整體評價：' + esc(OVERALL_METHOD[overall.method] || overall.method) + '；AI 初判，非人工複核</div>');
+      var statusHtml = statusLines.length ? '<details class="status-box"><summary>分析來源</summary>' + statusLines.join('') + '</details>' : '';
       return '<li class="review">' +
         '<div class="review-head"><span>' + esc(productById[r.productId] ? productById[r.productId].name : r.productId) + '</span>' + stars(r.rating) + '</div>' +
         (r.title ? '<p class="review-title">' + esc(r.title) + '</p>' : '') +

@@ -306,6 +306,14 @@ button:focus-visible, select:focus-visible, .hit:focus-visible {
 .tag-pos::before { background: var(--pos); }
 .tag-neg::before { background: var(--neg); }
 .tag-none { background: transparent; border: 1px dashed var(--axis); color: var(--muted); }
+/* 整體評價：只給沒標到面向的評論，刻意用虛線外框，和面向標籤區分 */
+.tag-overall { background: transparent; border: 1px dashed var(--axis); }
+.tag-overall::before { content: ""; width: 7px; height: 7px; border-radius: 50%; }
+.tag-overall-pos { border-color: var(--pos); }
+.tag-overall-neg { border-color: var(--neg); }
+.tag-overall-pos::before { background: var(--pos); }
+.tag-overall-neg::before { background: var(--neg); }
+.tag-overall-note { font-size: 0.75rem; color: var(--muted); align-self: center; }
 .status-box { margin-top: 8px; font-size: 0.78rem; color: var(--muted); }
 .status-box summary { cursor: pointer; color: var(--muted); }
 .status-line { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }

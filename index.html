@@ -86,6 +86,7 @@
         </label>
         <button type="button" class="ghost" id="filter-reset">清除篩選</button>
       </div>
+      <p class="hint">沒提到比較面向的評論，改標「整體好評／負評」（虛線框），只用於評論篩選，不計入上方圖表。</p>
       <p class="hint" id="review-count" role="status"></p>
       <ul id="review-list" class="review-list"></ul>
     </section>
@@ -100,6 +101,8 @@
   <!-- 資料：之後換成真實資料只要覆蓋 data/data.js -->
   <script src="data/data.js"></script>
   <script src="data/labels.js"></script>
+  <!-- 沒標到比較面向的評論之整體好評／負評（可省略，刪掉這行就恢復原狀） -->
+  <script src="data/overall_labels.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
