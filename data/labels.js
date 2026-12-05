@@ -330,6 +330,342 @@ window.SITE_LABELS = {
     "electronic_32655907cdbec6": {
       "name": "數據機",
       "group": "電腦周邊"
+    },
+    "electronic_aa7582e061abda": {
+      "name": "貼耳式耳機",
+      "group": "音訊"
+    },
+    "electronic_9b57d72bcf9d01": {
+      "name": "單板電腦",
+      "group": "電腦周邊"
+    },
+    "electronic_a17b6985607f44": {
+      "name": "單眼相機鏡頭",
+      "group": "攝影"
+    },
+    "electronic_3aaf31e151a483": {
+      "name": "居家警報系統",
+      "group": "居家安全"
+    },
+    "electronic_f7b54822e942c7": {
+      "name": "投影布幕",
+      "group": "影音家電"
+    },
+    "electronic_cd1b93b65270e4": {
+      "name": "GPS運動錶",
+      "group": "穿戴裝置"
+    },
+    "electronic_bffe1b0c0da28a": {
+      "name": "車用重低音單體",
+      "group": "車用電子"
+    },
+    "electronic_4bab867f084749": {
+      "name": "家用功率擴大機",
+      "group": "音訊"
+    },
+    "electronic_2745b5f0e55fff": {
+      "name": "短波收音機",
+      "group": "音訊"
+    },
+    "electronic_0f77532f177acf": {
+      "name": "耳機擴大機",
+      "group": "音訊"
+    },
+    "electronic_f24324476dd50f": {
+      "name": "桌上型電腦主機",
+      "group": "電腦周邊"
+    },
+    "electronic_492c2e83618c86": {
+      "name": "攝影三腳架",
+      "group": "攝影"
+    },
+    "electronic_44b3cd07b67421": {
+      "name": "動作偵測警報器",
+      "group": "居家安全"
+    },
+    "electronic_dc851d96c83ed5": {
+      "name": "家用DVD播放機",
+      "group": "影音家電"
+    },
+    "electronic_aa16f27bb1a6a1": {
+      "name": "雷達測速偵測器",
+      "group": "車用電子"
+    },
+    "electronic_76e6b751af2138": {
+      "name": "戶外喇叭",
+      "group": "音訊"
+    },
+    "electronic_3c24c1e9aaee13": {
+      "name": "卡式錄放音機",
+      "group": "音訊"
+    },
+    "electronic_0c82c3b750c3d0": {
+      "name": "耳機替換耳墊",
+      "group": "音訊"
+    },
+    "electronic_57837f6a1c465c": {
+      "name": "SD記憶卡",
+      "group": "電腦周邊"
+    },
+    "electronic_f8539cbea00b1d": {
+      "name": "單筒望遠鏡",
+      "group": "攝影"
+    },
+    "electronic_6c29c4340df1f2": {
+      "name": "背投電視替換燈泡",
+      "group": "影音家電"
+    },
+    "electronic_7150e63dbb6739": {
+      "name": "浴室收音機",
+      "group": "音訊"
+    },
+    "electronic_792b823ae29b5e": {
+      "name": "可攜式電視",
+      "group": "影音家電"
+    },
+    "electronic_bd2849d9b8220e": {
+      "name": "CPU空冷散熱器",
+      "group": "電腦周邊"
+    },
+    "electronic_ca915c22386653": {
+      "name": "USB數位顯微鏡",
+      "group": "攝影"
+    },
+    "electronic_c7cb2701f04c73": {
+      "name": "前級擴大機",
+      "group": "音訊"
+    },
+    "electronic_3ce0c313d8faf7": {
+      "name": "藍牙音訊發射器",
+      "group": "音訊"
+    },
+    "electronic_c84a218ed88ae2": {
+      "name": "迷你電腦",
+      "group": "電腦周邊"
+    },
+    "electronic_2d951822fe5ed7": {
+      "name": "無反光鏡相機",
+      "group": "攝影"
+    },
+    "electronic_1d94f9b32c137a": {
+      "name": "一體式水冷散熱器",
+      "group": "電腦周邊"
+    },
+    "electronic_3c110719edf2a0": {
+      "name": "攝影柔光箱",
+      "group": "攝影"
+    },
+    "electronic_10b5c7dedcb573": {
+      "name": "內接傳統硬碟",
+      "group": "電腦周邊"
+    },
+    "electronic_6336e4ec72c4ec": {
+      "name": "攝影底片",
+      "group": "攝影"
+    },
+    "electronic_de3c5382aa0ed4": {
+      "name": "Mesh無線網路系統",
+      "group": "電腦周邊"
+    },
+    "electronic_2aed8d66c81de9": {
+      "name": "內接網路卡",
+      "group": "電腦周邊"
+    },
+    "electronic_74a0aebab2ad27": {
+      "name": "無線基地台AP",
+      "group": "電腦周邊"
+    },
+    "electronic_22ad2ad3004e05": {
+      "name": "PCIe USB擴充卡",
+      "group": "電腦周邊"
+    },
+    "electronic_11b8e3f833033b": {
+      "name": "數字鍵盤",
+      "group": "電腦周邊"
+    },
+    "electronic_f66056f2b7286b": {
+      "name": "觸控筆",
+      "group": "電腦周邊"
+    },
+    "electronic_f8cbe2d3c9fec4": {
+      "name": "軌跡球滑鼠",
+      "group": "電腦周邊"
+    },
+    "electronic_56226c20c50ad7": {
+      "name": "列印伺服器",
+      "group": "電腦周邊"
+    },
+    "electronic_db1b1bc4ebf434": {
+      "name": "CompactFlash記憶卡",
+      "group": "電腦周邊"
+    },
+    "electronic_a2fe44aabe4e7f": {
+      "name": "魚探機",
+      "group": "車用電子"
+    },
+    "electronic_59aec3e6d63a14": {
+      "name": "電力線網路轉接器",
+      "group": "電腦周邊"
+    },
+    "electronic_22cd11ce53069e": {
+      "name": "落地式喇叭",
+      "group": "音訊"
+    },
+    "electronic_262f0de86da014": {
+      "name": "GPS定位追蹤器",
+      "group": "穿戴裝置"
+    },
+    "electronic_9a2dd26783f90c": {
+      "name": "生物光學顯微鏡",
+      "group": "攝影"
+    },
+    "electronic_797e68c888ff6f": {
+      "name": "3D眼鏡",
+      "group": "影音家電"
+    },
+    "electronic_796180c04dccea": {
+      "name": "AA／AAA充電電池充電器",
+      "group": "配件"
+    },
+    "electronic_ff5f2a66e718ea": {
+      "name": "防突波保護器",
+      "group": "配件"
+    },
+    "electronic_eb8309908bd95a": {
+      "name": "閱讀燈",
+      "group": "配件"
+    },
+    "electronic_7bfa3abdaab45e": {
+      "name": "一體式電腦",
+      "group": "電腦周邊"
+    },
+    "electronic_2abc745695cea0": {
+      "name": "中置喇叭",
+      "group": "音訊"
+    },
+    "electronic_92a3fa79bc3153": {
+      "name": "相機熱靴閃光燈",
+      "group": "攝影"
+    },
+    "electronic_b3654ae19d5327": {
+      "name": "二合一翻轉筆電",
+      "group": "電腦周邊"
+    },
+    "electronic_a6d623ee84da22": {
+      "name": "網路收音機",
+      "group": "音訊"
+    },
+    "electronic_beb338dc513d6f": {
+      "name": "商品攝影棚燈箱",
+      "group": "攝影"
+    },
+    "electronic_e37994ea57758b": {
+      "name": "USB電視調諧器",
+      "group": "電腦周邊"
+    },
+    "electronic_0a12eaefbb8895": {
+      "name": "攝影滑軌",
+      "group": "攝影"
+    },
+    "electronic_e8f9ba3aa0a9c3": {
+      "name": "電腦吸塵器",
+      "group": "電腦周邊"
+    },
+    "electronic_d1d82f233ede88": {
+      "name": "攝影三腳架雲台",
+      "group": "攝影"
+    },
+    "electronic_3b363fb125c8f2": {
+      "name": "USB風扇",
+      "group": "電腦周邊"
+    },
+    "electronic_7c0ab986764922": {
+      "name": "攝影單腳架",
+      "group": "攝影"
+    },
+    "electronic_cc45a009c20b37": {
+      "name": "硬碟外接盒",
+      "group": "電腦周邊"
+    },
+    "electronic_b1ea5ab88a2fb0": {
+      "name": "螢幕支臂",
+      "group": "電腦周邊"
+    },
+    "electronic_0c4e5366312b89": {
+      "name": "巴羅增倍鏡",
+      "group": "攝影"
+    },
+    "electronic_d4e95406e2c0b7": {
+      "name": "一次性底片相機",
+      "group": "攝影"
+    },
+    "electronic_e57001ecba7226": {
+      "name": "電腦通話耳麥",
+      "group": "電腦周邊"
+    },
+    "electronic_df0648ec5424e3": {
+      "name": "攝影固定夾具",
+      "group": "攝影"
+    },
+    "electronic_5dd3dafdeeb308": {
+      "name": "電動除塵吹風機",
+      "group": "電腦周邊"
+    },
+    "electronic_96db16e6762d24": {
+      "name": "相機快門遙控器",
+      "group": "攝影"
+    },
+    "electronic_10e0a3f06f212a": {
+      "name": "顯示卡散熱器",
+      "group": "電腦周邊"
+    },
+    "electronic_e3746cf26ce4f0": {
+      "name": "減光濾鏡ND",
+      "group": "攝影"
+    },
+    "electronic_7da305b8fe3f90": {
+      "name": "USB軟碟機",
+      "group": "電腦周邊"
+    },
+    "electronic_5226e44b68050a": {
+      "name": "偏光濾鏡CPL",
+      "group": "攝影"
+    },
+    "electronic_4232746b2cafea": {
+      "name": "電腦機殼風扇",
+      "group": "電腦周邊"
+    },
+    "electronic_8d0b97e1935894": {
+      "name": "UV保護濾鏡",
+      "group": "攝影"
+    },
+    "electronic_5f326b09eb331c": {
+      "name": "CD-RW可複寫光碟",
+      "group": "電腦周邊"
+    },
+    "electronic_0969572af039d9": {
+      "name": "微距接寫環",
+      "group": "攝影"
+    },
+    "electronic_c5395485b3a3de": {
+      "name": "被動散熱片",
+      "group": "電腦周邊"
+    },
+    "electronic_17f78540985f6c": {
+      "name": "相機鏡頭蓋",
+      "group": "攝影"
+    },
+    "electronic_584efc0d4a61db": {
+      "name": "導熱墊片",
+      "group": "電腦周邊"
+    },
+    "electronic_0be4695adb3418": {
+      "name": "光照測量儀",
+      "group": "攝影"
+    },
+    "electronic_740c685b3ca36c": {
+      "name": "相機鏡頭遮光罩",
+      "group": "攝影"
     }
   },
   "products": {

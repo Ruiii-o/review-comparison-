@@ -1295,6 +1295,1350 @@ window.SITE_DATA = {
       "category": "electronic_4dc5079dc91404",
       "category_id": "electronic_4dc5079dc91404",
       "review_count": 20
+    },
+    {
+      "product_id": "B0787KLT56",
+      "product_name": "Kids Headphones - noot products K11 Foldable Stereo Tangle-Free 3.5mm Jack Wired Cord On-Ear Headset for Children/Teens/Boys/Girls/Smartphones/School/Kindle/Airplane Travel/Plane/Tablet (Navy/Teal)",
+      "display_name": "Kids Headphones - noot products K11 Foldable Stereo Tangle-Free 3.5mm Jack Wired Cord On-Ear Headset for Children/Teens/Boys/Girls/Smartphones/School/Kindle/Airplane Travel/Plane/Tablet (Navy/Teal)",
+      "category": "electronic_aa7582e061abda",
+      "category_id": "electronic_aa7582e061abda",
+      "review_count": 20
+    },
+    {
+      "product_id": "B078RGL8SB",
+      "product_name": "ELECDER i37 Kids Headphones Children Girls Boys Teens Foldable Adjustable On Ear Headphones 3.5mm Jack Compatible Cellphones Computer MP3/4 Kindle School Tablet Rose/Pink",
+      "display_name": "ELECDER i37 Kids Headphones Children Girls Boys Teens Foldable Adjustable On Ear Headphones 3.5mm Jack Compatible Cellphones Computer MP3/4 Kindle School Tablet Rose/Pink",
+      "category": "electronic_aa7582e061abda",
+      "category_id": "electronic_aa7582e061abda",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07TN34PCN",
+      "product_name": "Raspberry Pi 4 Model B 2019 Quad Core 64 Bit WiFi Bluetooth (4GB)",
+      "display_name": "Raspberry Pi 4 Model B 2019 Quad Core 64 Bit WiFi Bluetooth (4GB)",
+      "category": "electronic_9b57d72bcf9d01",
+      "category_id": "electronic_9b57d72bcf9d01",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00LPESRUK",
+      "product_name": "Raspberry Pi 1 Model B+ (B PLUS) 512MB Computer Board (2014)",
+      "display_name": "Raspberry Pi 1 Model B+ (B PLUS) 512MB Computer Board (2014)",
+      "category": "electronic_9b57d72bcf9d01",
+      "category_id": "electronic_9b57d72bcf9d01",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00V8VMXFU",
+      "product_name": "Nikon AF-S Nikkor 50mm f/1.8G Lens",
+      "display_name": "Nikon AF-S Nikkor 50mm f/1.8G Lens",
+      "category": "electronic_a17b6985607f44",
+      "category_id": "electronic_a17b6985607f44",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0064I7INO",
+      "product_name": "Sigma 70-300mm f/4-5.6 DG Macro Telephoto Zoom Lens for Pentax SLR Cameras - International Version (No Warranty)",
+      "display_name": "Sigma 70-300mm f/4-5.6 DG Macro Telephoto Zoom Lens for Pentax SLR Cameras - International Version (No Warranty)",
+      "category": "electronic_a17b6985607f44",
+      "category_id": "electronic_a17b6985607f44",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0C2XMC1TT",
+      "product_name": "GE Personal Security Window and Door Alarm, 2 Pack, DIY Protection, Burglar Alert, Wireless Chime/Alarm, Easy Installation, Ideal for Home, Garage, Apartment and More, 45115",
+      "display_name": "GE Personal Security Window and Door Alarm, 2 Pack, DIY Protection, Burglar Alert, Wireless Chime/Alarm, Easy Installation, Ideal for Home, Garage, Apartment and More, 45115",
+      "category": "electronic_3aaf31e151a483",
+      "category_id": "electronic_3aaf31e151a483",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BT1TM3S2",
+      "product_name": "GE Personal Security Window and Door Alarm, 1 Pack, DIY Protection, Burglar Alert, Wireless, Magnetic Sensor, Off/Chime/Alarm, Easy Installation, Ideal for Home, Garage, Apartment and More, 56789",
+      "display_name": "GE Personal Security Window and Door Alarm, 1 Pack, DIY Protection, Burglar Alert, Wireless, Magnetic Sensor, Off/Chime/Alarm, Easy Installation, Ideal for Home, Garage, Apartment and More, 56789",
+      "category": "electronic_3aaf31e151a483",
+      "category_id": "electronic_3aaf31e151a483",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08KHN8TPP",
+      "product_name": "Silver Ticket Products STR Series 6 Piece Home Theater Fixed Frame 4K / 8K Ultra HD, HDTV, HDR & Active 3D Movie Projection Screen, 16:9 Format, 110\" Diagonal, Woven Acoustic Material STR-169110-WAB",
+      "display_name": "Silver Ticket Products STR Series 6 Piece Home Theater Fixed Frame 4K / 8K Ultra HD, HDTV, HDR & Active 3D Movie Projection Screen, 16:9 Format, 110\" Diagonal, Woven Acoustic Material STR-169110-WAB",
+      "category": "electronic_f7b54822e942c7",
+      "category_id": "electronic_f7b54822e942c7",
+      "review_count": 20
+    },
+    {
+      "product_id": "B092JCDHKH",
+      "product_name": "Elite Screens Manual Series, 120-INCH 16:9, Pull Down Manual Projector Screen with AUTO LOCK, Movie Home Theater 8K / 4K Ultra HD 3D Ready, 2-YEAR WARRANTY, M120UWH2",
+      "display_name": "Elite Screens Manual Series, 120-INCH 16:9, Pull Down Manual Projector Screen with AUTO LOCK, Movie Home Theater 8K / 4K Ultra HD 3D Ready, 2-YEAR WARRANTY, M120UWH2",
+      "category": "electronic_f7b54822e942c7",
+      "category_id": "electronic_f7b54822e942c7",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0B5NTLY69",
+      "product_name": "Garmin 010-02159-00 fenix 6S, Premium Multisport GPS Watch, Smaller-Sized, Heat and Altitude Adjusted V02 Max, Pulse Ox Sensors and Training Load Focus, White",
+      "display_name": "Garmin 010-02159-00 fenix 6S, Premium Multisport GPS Watch, Smaller-Sized, Heat and Altitude Adjusted V02 Max, Pulse Ox Sensors and Training Load Focus, White",
+      "category": "electronic_cd1b93b65270e4",
+      "category_id": "electronic_cd1b93b65270e4",
+      "review_count": 20
+    },
+    {
+      "product_id": "B084LN55B3",
+      "product_name": "Garmin fēnix 5s, Premium and Rugged Smaller-Sized Multisport GPS Smartwatch, Silver/Black",
+      "display_name": "Garmin fēnix 5s, Premium and Rugged Smaller-Sized Multisport GPS Smartwatch, Silver/Black",
+      "category": "electronic_cd1b93b65270e4",
+      "category_id": "electronic_cd1b93b65270e4",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0C21VGY5N",
+      "product_name": "BOSS Audio Systems CXX10 Chaos Exxtreme Series 10 Inch Car Subwoofer - 800 Watts Max, Single 4 Ohm Voice Coil, Hook Up to Amp",
+      "display_name": "BOSS Audio Systems CXX10 Chaos Exxtreme Series 10 Inch Car Subwoofer - 800 Watts Max, Single 4 Ohm Voice Coil, Hook Up to Amp",
+      "category": "electronic_bffe1b0c0da28a",
+      "category_id": "electronic_bffe1b0c0da28a",
+      "review_count": 20
+    },
+    {
+      "product_id": "B078WC93V7",
+      "product_name": "Skar Audio SDR-15 D4 15\" 1200 Watt Max Power Dual 4 Ohm Car Subwoofer",
+      "display_name": "Skar Audio SDR-15 D4 15\" 1200 Watt Max Power Dual 4 Ohm Car Subwoofer",
+      "category": "electronic_bffe1b0c0da28a",
+      "category_id": "electronic_bffe1b0c0da28a",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00NB7Z7OI",
+      "product_name": "Yamaha Audio A-S301BL Natural Sound Integrated Stereo Amplifier (Black)",
+      "display_name": "Yamaha Audio A-S301BL Natural Sound Integrated Stereo Amplifier (Black)",
+      "category": "electronic_4bab867f084749",
+      "category_id": "electronic_4bab867f084749",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0C68QBKCS",
+      "product_name": "Sunbuck Bluetooth 5.0 Stereo Power Amplifier - 220W Dual Channel Sound, 12V Audio Stereo Receiver w/RCA, USB, SD, MIC in, LED Display, Remote, Bass & Treble Control, for Home Speakers, AS-25BU",
+      "display_name": "Sunbuck Bluetooth 5.0 Stereo Power Amplifier - 220W Dual Channel Sound, 12V Audio Stereo Receiver w/RCA, USB, SD, MIC in, LED Display, Remote, Bass & Treble Control, for Home Speakers, AS-25BU",
+      "category": "electronic_4bab867f084749",
+      "category_id": "electronic_4bab867f084749",
+      "review_count": 20
+    },
+    {
+      "product_id": "B01ARN28SQ",
+      "product_name": "Retekess V115 Digital Radio AM FM, Portable Shortwave Radios, Rechargeable Radio Digital Tuner and Presets, Support Micro SD and AUX Record, Bass Speaker",
+      "display_name": "Retekess V115 Digital Radio AM FM, Portable Shortwave Radios, Rechargeable Radio Digital Tuner and Presets, Support Micro SD and AUX Record, Bass Speaker",
+      "category": "electronic_2745b5f0e55fff",
+      "category_id": "electronic_2745b5f0e55fff",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0C41SYCS9",
+      "product_name": "Eton - Elite 750, The Classic AM/FM/LW/VHF/Shortwave Radio with Single Side Band, 360° Rotating AM Antenna, 1000 Channels, Back-Up Battery Packs, Commitment to Preparedness",
+      "display_name": "Eton - Elite 750, The Classic AM/FM/LW/VHF/Shortwave Radio with Single Side Band, 360° Rotating AM Antenna, 1000 Channels, Back-Up Battery Packs, Commitment to Preparedness",
+      "category": "electronic_2745b5f0e55fff",
+      "category_id": "electronic_2745b5f0e55fff",
+      "review_count": 20
+    },
+    {
+      "product_id": "B000KUCQXY",
+      "product_name": "Behringer MICROMON MA400 Ultra-Compact Monitor Headphone Amplifier, Silver",
+      "display_name": "Behringer MICROMON MA400 Ultra-Compact Monitor Headphone Amplifier, Silver",
+      "category": "electronic_0f77532f177acf",
+      "category_id": "electronic_0f77532f177acf",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07M5MHKRT",
+      "product_name": "Monolith Liquid Platinum Headphone Amplifier - Designed by Alex Cavalli | 3.6 Watts Per Channel, Fully Balanced Amp",
+      "display_name": "Monolith Liquid Platinum Headphone Amplifier - Designed by Alex Cavalli | 3.6 Watts Per Channel, Fully Balanced Amp",
+      "category": "electronic_0f77532f177acf",
+      "category_id": "electronic_0f77532f177acf",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0C37QCPZD",
+      "product_name": "iBUYPOWER Pro Gaming PC Computer Desktop Y60265i (Intel Core i7-12700KF 3.6GHz, Nvidia Geforce RTX 3070 8 GB, 32 GB DDR4 RGB, 1 TB NVMe, RGB Fans, WiFi Ready, Windows 11 Home)",
+      "display_name": "iBUYPOWER Pro Gaming PC Computer Desktop Y60265i (Intel Core i7-12700KF 3.6GHz, Nvidia Geforce RTX 3070 8 GB, 32 GB DDR4 RGB, 1 TB NVMe, RGB Fans, WiFi Ready, Windows 11 Home)",
+      "category": "electronic_f24324476dd50f",
+      "category_id": "electronic_f24324476dd50f",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07ZS8JCZ9",
+      "product_name": "CyberpowerPC Gamer Xtreme VR Gaming PC, Liquid Cool Intel Core i9-9900K 3.6GHz, NVIDIA GeForce RTX 2070 Super 8GB, 16GB DDR4, 1TB PCI-E NVMe SSD, WiFi Ready & Win 10 Home (GXiVR8080A8, Black)",
+      "display_name": "CyberpowerPC Gamer Xtreme VR Gaming PC, Liquid Cool Intel Core i9-9900K 3.6GHz, NVIDIA GeForce RTX 2070 Super 8GB, 16GB DDR4, 1TB PCI-E NVMe SSD, WiFi Ready & Win 10 Home (GXiVR8080A8, Black)",
+      "category": "electronic_f24324476dd50f",
+      "category_id": "electronic_f24324476dd50f",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07HL5SDPQ",
+      "product_name": "Amazon Basics Lightweight Adjustable Mini Tripod Stand - Pack of 4, 5 - 7.5 Inches, Black",
+      "display_name": "Amazon Basics Lightweight Adjustable Mini Tripod Stand - Pack of 4, 5 - 7.5 Inches, Black",
+      "category": "electronic_492c2e83618c86",
+      "category_id": "electronic_492c2e83618c86",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07Y5XFPNW",
+      "product_name": "MeFoto RoadTrip Classic CF Leather Edition Lightweight 61.6\" Carbon Fiber Tripod/Monopod, w/Case, Twist Locks, Dual Action Ballhead w/Arca Swiss Plate - Titanium (C1350Q1TL)",
+      "display_name": "MeFoto RoadTrip Classic CF Leather Edition Lightweight 61.6\" Carbon Fiber Tripod/Monopod, w/Case, Twist Locks, Dual Action Ballhead w/Arca Swiss Plate - Titanium (C1350Q1TL)",
+      "category": "electronic_492c2e83618c86",
+      "category_id": "electronic_492c2e83618c86",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0B2WN8222",
+      "product_name": "Guardline 500 Foot Range Wireless Driveway Alarm [4 Motion Detector Alarm Sensors & 1 Receiver] Weatherproof Outdoor Security Alert System for Home & Property",
+      "display_name": "Guardline 500 Foot Range Wireless Driveway Alarm [4 Motion Detector Alarm Sensors & 1 Receiver] Weatherproof Outdoor Security Alert System for Home & Property",
+      "category": "electronic_44b3cd07b67421",
+      "category_id": "electronic_44b3cd07b67421",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09YLX1834",
+      "product_name": "eMACROS Long Range Solar Wireless Driveway Alarm Outdoor Weather Resistant Motion Sensor & Detector-Security Alert System-Monitor & Protect Outside Property",
+      "display_name": "eMACROS Long Range Solar Wireless Driveway Alarm Outdoor Weather Resistant Motion Sensor & Detector-Security Alert System-Monitor & Protect Outside Property",
+      "category": "electronic_44b3cd07b67421",
+      "category_id": "electronic_44b3cd07b67421",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00FFJ3QUC",
+      "product_name": "Sony DVP-SR510H DVD Player (Renewed)",
+      "display_name": "Sony DVP-SR510H DVD Player (Renewed)",
+      "category": "electronic_dc851d96c83ed5",
+      "category_id": "electronic_dc851d96c83ed5",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09RMRS767",
+      "product_name": "DVD Players for TV, HD DVD Player, Compact Home DVD Player , All Region HDMI 1080P HD DVD/JPEG/CD-R/CD-RW/ CD Player with Remote USB Port PAL/NTSC (2022 New DVD)",
+      "display_name": "DVD Players for TV, HD DVD Player, Compact Home DVD Player , All Region HDMI 1080P HD DVD/JPEG/CD-R/CD-RW/ CD Player with Remote USB Port PAL/NTSC (2022 New DVD)",
+      "category": "electronic_dc851d96c83ed5",
+      "category_id": "electronic_dc851d96c83ed5",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00XI173IK",
+      "product_name": "Beltronics Vector V940 Radar Detector",
+      "display_name": "Beltronics Vector V940 Radar Detector",
+      "category": "electronic_aa16f27bb1a6a1",
+      "category_id": "electronic_aa16f27bb1a6a1",
+      "review_count": 20
+    },
+    {
+      "product_id": "B01C0B0RWC",
+      "product_name": "Uniden DFR7 Super Long Range Wide Band Laser/Radar Detector, Built-in GPS w/Mute Memory, Voice Alerts, Red Light & Speed Camera Alerts, OLED Display, Black",
+      "display_name": "Uniden DFR7 Super Long Range Wide Band Laser/Radar Detector, Built-in GPS w/Mute Memory, Voice Alerts, Red Light & Speed Camera Alerts, OLED Display, Black",
+      "category": "electronic_aa16f27bb1a6a1",
+      "category_id": "electronic_aa16f27bb1a6a1",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BHYBC8NM",
+      "product_name": "Polk Audio Atrium 4 Outdoor Speakers with Powerful Bass (Pair, White), All-Weather Durability, Broad Sound Coverage, Speed-Lock Mounting System",
+      "display_name": "Polk Audio Atrium 4 Outdoor Speakers with Powerful Bass (Pair, White), All-Weather Durability, Broad Sound Coverage, Speed-Lock Mounting System",
+      "category": "electronic_76e6b751af2138",
+      "category_id": "electronic_76e6b751af2138",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08SRC7S69",
+      "product_name": "Pyle 3-way Mini Box Speaker System - 3.5 Inch 200 Watt Weatherproof Marine Grade Mount Speakers - in a Heavy Duty ABS Enclosure Grill - Home, Boat, Poolside, Patio Indoor Outdoor Use- PLMR24B (Black)",
+      "display_name": "Pyle 3-way Mini Box Speaker System - 3.5 Inch 200 Watt Weatherproof Marine Grade Mount Speakers - in a Heavy Duty ABS Enclosure Grill - Home, Boat, Poolside, Patio Indoor Outdoor Use- PLMR24B (Black)",
+      "category": "electronic_76e6b751af2138",
+      "category_id": "electronic_76e6b751af2138",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00XJK7F60",
+      "product_name": "ION Tape Express Plus | Cassette Player and Tape-to-Digital Converter with USB & 1/8\" Out",
+      "display_name": "ION Tape Express Plus | Cassette Player and Tape-to-Digital Converter with USB & 1/8\" Out",
+      "category": "electronic_3c24c1e9aaee13",
+      "category_id": "electronic_3c24c1e9aaee13",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0081I1UJS",
+      "product_name": "Craig CS2301A Personal Cassette Player with AM/FM Stereo Radio and Headphones in Grey and Silver | Removable Belt Clip | 3 Keys Button | DC Operation |",
+      "display_name": "Craig CS2301A Personal Cassette Player with AM/FM Stereo Radio and Headphones in Grey and Silver | Removable Belt Clip | 3 Keys Button | DC Operation |",
+      "category": "electronic_3c24c1e9aaee13",
+      "category_id": "electronic_3c24c1e9aaee13",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BVCMW9DS",
+      "product_name": "WC Wicked Cushions Upgraded Replacement Ear Pads for Bose QC35 & QC35ii (QuietComfort 35) Headphones & More - Softer Leather, Luxurious Memory Foam, Added Thickness, Extra Durability | (Black)",
+      "display_name": "WC Wicked Cushions Upgraded Replacement Ear Pads for Bose QC35 & QC35ii (QuietComfort 35) Headphones & More - Softer Leather, Luxurious Memory Foam, Added Thickness, Extra Durability | (Black)",
+      "category": "electronic_0c82c3b750c3d0",
+      "category_id": "electronic_0c82c3b750c3d0",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09GNLLS7B",
+      "product_name": "Brainwavz Replacement Earpads for ATH M50X, M50BT, Steelseries Arctis, Pro Wireless & Stealth, HyperX Cloud, AKG, SHURE & Many More Headphones with Memory Foam Ear Pad Cushions (Brown)",
+      "display_name": "Brainwavz Replacement Earpads for ATH M50X, M50BT, Steelseries Arctis, Pro Wireless & Stealth, HyperX Cloud, AKG, SHURE & Many More Headphones with Memory Foam Ear Pad Cushions (Brown)",
+      "category": "electronic_0c82c3b750c3d0",
+      "category_id": "electronic_0c82c3b750c3d0",
+      "review_count": 20
+    },
+    {
+      "product_id": "B009RUZ7TS",
+      "product_name": "SanDisk 32GB Class 4 SDHC Memory Card, Frustration-Free Packaging- SDSDB-032G-AFFP (Label May Change)",
+      "display_name": "SanDisk 32GB Class 4 SDHC Memory Card, Frustration-Free Packaging- SDSDB-032G-AFFP (Label May Change)",
+      "category": "electronic_57837f6a1c465c",
+      "category_id": "electronic_57837f6a1c465c",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07WMB4XS4",
+      "product_name": "SanDisk Ultra 16GB Class 10 SDHC UHS-I Memory Card up to 80MB/s (SDSDUNC-016G-GN6IN)",
+      "display_name": "SanDisk Ultra 16GB Class 10 SDHC UHS-I Memory Card up to 80MB/s (SDSDUNC-016G-GN6IN)",
+      "category": "electronic_57837f6a1c465c",
+      "category_id": "electronic_57837f6a1c465c",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00X9SIN3Q",
+      "product_name": "Ohuhu 8x40 Dual Focus Monocular Telescope / Monocular Scope for Hunting, Camping, Surveillance",
+      "display_name": "Ohuhu 8x40 Dual Focus Monocular Telescope / Monocular Scope for Hunting, Camping, Surveillance",
+      "category": "electronic_f8539cbea00b1d",
+      "category_id": "electronic_f8539cbea00b1d",
+      "review_count": 20
+    },
+    {
+      "product_id": "B01L6WJI26",
+      "product_name": "Monocular Telescope 16x52, Fdorla High Powered Monocular Scopes Dual Focus Optics Waterproof/Anti-Fog Spotting Scopes [Low-Light-Level Night Vision]For Outdoor Hiking, Hunting, Camping, Bird Watching",
+      "display_name": "Monocular Telescope 16x52, Fdorla High Powered Monocular Scopes Dual Focus Optics Waterproof/Anti-Fog Spotting Scopes [Low-Light-Level Night Vision]For Outdoor Hiking, Hunting, Camping, Bird Watching",
+      "category": "electronic_f8539cbea00b1d",
+      "category_id": "electronic_f8539cbea00b1d",
+      "review_count": 20
+    },
+    {
+      "product_id": "B003ISY34U",
+      "product_name": "TV Lamp Module XL-2100U",
+      "display_name": "TV Lamp Module XL-2100U",
+      "category": "electronic_6c29c4340df1f2",
+      "category_id": "electronic_6c29c4340df1f2",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0045DF81O",
+      "product_name": "PHILIPS 915B403001 REAR PROJECTION LAMP FOR MITSUBISHI",
+      "display_name": "PHILIPS 915B403001 REAR PROJECTION LAMP FOR MITSUBISHI",
+      "category": "electronic_6c29c4340df1f2",
+      "category_id": "electronic_6c29c4340df1f2",
+      "review_count": 20
+    },
+    {
+      "product_id": "B074P4MG1Q",
+      "product_name": "Sangean H201 Portable AM/FM/Weather Alert Digital Tuning Waterproof Shower Radio White",
+      "display_name": "Sangean H201 Portable AM/FM/Weather Alert Digital Tuning Waterproof Shower Radio White",
+      "category": "electronic_7150e63dbb6739",
+      "category_id": "electronic_7150e63dbb6739",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00000DM9W",
+      "product_name": "Sony ICF-S79V Weather Band Shower Radio (Discontinued by Manufacturer)",
+      "display_name": "Sony ICF-S79V Weather Band Shower Radio (Discontinued by Manufacturer)",
+      "category": "electronic_7150e63dbb6739",
+      "category_id": "electronic_7150e63dbb6739",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07JZF1KPJ",
+      "product_name": "Tyler 9\" Portable TV LCD Monitor Rechargeable Battery Powered Wireless Capability HD-TV, USB, SD Card, AC/DC, Remote Control Built in Stand Small for Car Kids Travel",
+      "display_name": "Tyler 9\" Portable TV LCD Monitor Rechargeable Battery Powered Wireless Capability HD-TV, USB, SD Card, AC/DC, Remote Control Built in Stand Small for Car Kids Travel",
+      "category": "electronic_792b823ae29b5e",
+      "category_id": "electronic_792b823ae29b5e",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08DZRRM2W",
+      "product_name": "Milanix 7” Rechargeable Small Portable TV with LCD Widescreen Display, 2-Way Stand, Digital Tuner, and High-Power Antenna for Home, Camping, Car Travel, and RV, USB and SD Card Slot, FM Radio, AV Input",
+      "display_name": "Milanix 7” Rechargeable Small Portable TV with LCD Widescreen Display, 2-Way Stand, Digital Tuner, and High-Power Antenna for Home, Camping, Car Travel, and RV, USB and SD Card Slot, FM Radio, AV Input",
+      "category": "electronic_792b823ae29b5e",
+      "category_id": "electronic_792b823ae29b5e",
+      "review_count": 20
+    },
+    {
+      "product_id": "B002VKVZ1A",
+      "product_name": "Noctua NH-D14, Premium CPU Cooler with Dual NF-P14 PWM and NF-P12 PWM Fans (Brown)",
+      "display_name": "Noctua NH-D14, Premium CPU Cooler with Dual NF-P14 PWM and NF-P12 PWM Fans (Brown)",
+      "category": "electronic_bd2849d9b8220e",
+      "category_id": "electronic_bd2849d9b8220e",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00QCEWTAW",
+      "product_name": "Noctua NH-D9L, Premium CPU Cooler with NF-A9 92mm Fan (Brown) for Desktop",
+      "display_name": "Noctua NH-D9L, Premium CPU Cooler with NF-A9 92mm Fan (Brown) for Desktop",
+      "category": "electronic_bd2849d9b8220e",
+      "category_id": "electronic_bd2849d9b8220e",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0C1WS4TPF",
+      "product_name": "LCD Digital Microscope,5.5 Inch 1080P 10 Megapixels,1-1000X Magnification Zoom Wireless USB Stereo Microscope Camera,10MP Camera Video Recorder with HD Screen",
+      "display_name": "LCD Digital Microscope,5.5 Inch 1080P 10 Megapixels,1-1000X Magnification Zoom Wireless USB Stereo Microscope Camera,10MP Camera Video Recorder with HD Screen",
+      "category": "electronic_ca915c22386653",
+      "category_id": "electronic_ca915c22386653",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0C39ZP5R8",
+      "product_name": "Elikliv EDM43 4.3\" Coin Microscope, LCD Digital Microscope 1000x, Coin Magnifier with 8 Adjustable LED Lights, PC View, Windows Compatible(White)",
+      "display_name": "Elikliv EDM43 4.3\" Coin Microscope, LCD Digital Microscope 1000x, Coin Magnifier with 8 Adjustable LED Lights, PC View, Windows Compatible(White)",
+      "category": "electronic_ca915c22386653",
+      "category_id": "electronic_ca915c22386653",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07SDGZ2NJ",
+      "product_name": "Pyle Phono Turntable Preamp - Mini Electronic Audio Stereo Phonograph Preamplifier with RCA Input, RCA Output & Low Noise Operation Powered by 12 Volt DC Adapter - PP999 , Black",
+      "display_name": "Pyle Phono Turntable Preamp - Mini Electronic Audio Stereo Phonograph Preamplifier with RCA Input, RCA Output & Low Noise Operation Powered by 12 Volt DC Adapter - PP999 , Black",
+      "category": "electronic_c7cb2701f04c73",
+      "category_id": "electronic_c7cb2701f04c73",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07XNTHHBP",
+      "product_name": "Fosi Audio Box X2 Phono Preamp for MM Turntable Phonograph Preamplifier with Gain Gear Mini Stereo Audio Hi-Fi Pre-Amplifier for Record Player with DC 12V Power Supply",
+      "display_name": "Fosi Audio Box X2 Phono Preamp for MM Turntable Phonograph Preamplifier with Gain Gear Mini Stereo Audio Hi-Fi Pre-Amplifier for Record Player with DC 12V Power Supply",
+      "category": "electronic_c7cb2701f04c73",
+      "category_id": "electronic_c7cb2701f04c73",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08LQ43914",
+      "product_name": "Visible Bluetooth Transmitter Receiver for TV PC - Tensun Bluetooth Audio Transmitter Adapter 3.5mm with Display Screen, Low Latency AUX RCA Stereo Bluetooth 5.0 Adapter for Headphones Speaker Car",
+      "display_name": "Visible Bluetooth Transmitter Receiver for TV PC - Tensun Bluetooth Audio Transmitter Adapter 3.5mm with Display Screen, Low Latency AUX RCA Stereo Bluetooth 5.0 Adapter for Headphones Speaker Car",
+      "category": "electronic_3ce0c313d8faf7",
+      "category_id": "electronic_3ce0c313d8faf7",
+      "review_count": 20
+    },
+    {
+      "product_id": "B072V5NXPY",
+      "product_name": "Avantree Priva IIA Bluetooth Transmitter, Dual Link aptX Low Latency for TV PC (3.5mm AUX, RCA, NOT Optical), Built-in Battery for Portable Use, Wireless Audio Adapter for Headphones",
+      "display_name": "Avantree Priva IIA Bluetooth Transmitter, Dual Link aptX Low Latency for TV PC (3.5mm AUX, RCA, NOT Optical), Built-in Battery for Portable Use, Wireless Audio Adapter for Headphones",
+      "category": "electronic_3ce0c313d8faf7",
+      "category_id": "electronic_3ce0c313d8faf7",
+      "review_count": 20
+    },
+    {
+      "product_id": "B06XFT48Z2",
+      "product_name": "Intel NUC 7 Mainstream Kit (NUC7i3BNHX1) - Core i3, 16GB Optane Memory, Add't Components Needed",
+      "display_name": "Intel NUC 7 Mainstream Kit (NUC7i3BNHX1) - Core i3, 16GB Optane Memory, Add't Components Needed",
+      "category": "electronic_c84a218ed88ae2",
+      "category_id": "electronic_c84a218ed88ae2",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BGKHJ22Z",
+      "product_name": "Mini PC Windows 11 Pro GK41 Mini Desktop Computers 8GB DDR4 128GB SSD Intel Celeron J4125 Processor Dual LAN Mini PC, Digital Mic, Business Small PC 4K HDMI/DisplayPort HTPC, Dual Band Wi-Fi Micro PC",
+      "display_name": "Mini PC Windows 11 Pro GK41 Mini Desktop Computers 8GB DDR4 128GB SSD Intel Celeron J4125 Processor Dual LAN Mini PC, Digital Mic, Business Small PC 4K HDMI/DisplayPort HTPC, Dual Band Wi-Fi Micro PC",
+      "category": "electronic_c84a218ed88ae2",
+      "category_id": "electronic_c84a218ed88ae2",
+      "review_count": 20
+    },
+    {
+      "product_id": "B077PSDB4X",
+      "product_name": "Sony Alpha a6000 Mirrorless Digital Camera with 16-50 mm Lens 24.3MP (Silver)",
+      "display_name": "Sony Alpha a6000 Mirrorless Digital Camera with 16-50 mm Lens 24.3MP (Silver)",
+      "category": "electronic_2d951822fe5ed7",
+      "category_id": "electronic_2d951822fe5ed7",
+      "review_count": 20
+    },
+    {
+      "product_id": "B01725JL8C",
+      "product_name": "Olympus OM-D E-M10 Mark II Mirrorless Camera with 14-42mm II R Lens (Black)",
+      "display_name": "Olympus OM-D E-M10 Mark II Mirrorless Camera with 14-42mm II R Lens (Black)",
+      "category": "electronic_2d951822fe5ed7",
+      "category_id": "electronic_2d951822fe5ed7",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0C5LYQL9L",
+      "product_name": "Corsair iCUE H150i RGB Elite Liquid CPU Cooler (16 Dynamic RGB LEDs, 120mm AF Elite Series FDB Fans, 360mm Radiator, iCUE Software Compatible, LGA 1700, 1200, 115X, 2066, and AM4 Sockets) Black",
+      "display_name": "Corsair iCUE H150i RGB Elite Liquid CPU Cooler (16 Dynamic RGB LEDs, 120mm AF Elite Series FDB Fans, 360mm Radiator, iCUE Software Compatible, LGA 1700, 1200, 115X, 2066, and AM4 Sockets) Black",
+      "category": "electronic_1d94f9b32c137a",
+      "category_id": "electronic_1d94f9b32c137a",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BYJHHV9C",
+      "product_name": "Thermaltake TH360 ARGB Motherboard Sync Edition AM5/AMD/Intel LGA1200 Ready All-in-One Liquid Cooling System 360mm High Efficiency Radiator CPU Cooler CL-W300-PL12SW-A Black",
+      "display_name": "Thermaltake TH360 ARGB Motherboard Sync Edition AM5/AMD/Intel LGA1200 Ready All-in-One Liquid Cooling System 360mm High Efficiency Radiator CPU Cooler CL-W300-PL12SW-A Black",
+      "category": "electronic_1d94f9b32c137a",
+      "category_id": "electronic_1d94f9b32c137a",
+      "review_count": 20
+    },
+    {
+      "product_id": "B01B6KE6IE",
+      "product_name": "CowboyStudio Fancy Pro 37 Inch Octagon Umbrella Speedlite Softbox for Flash Light",
+      "display_name": "CowboyStudio Fancy Pro 37 Inch Octagon Umbrella Speedlite Softbox for Flash Light",
+      "category": "electronic_3c110719edf2a0",
+      "category_id": "electronic_3c110719edf2a0",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00WUI45QU",
+      "product_name": "Neewer 20x28\"/50x70cm Rectangular Softbox Compatible with Neewer N-250W N-300W C-250 C-300 300DI 250DI 300SDI 250SDI Studio Strobe Flash Monolight",
+      "display_name": "Neewer 20x28\"/50x70cm Rectangular Softbox Compatible with Neewer N-250W N-300W C-250 C-300 300DI 250DI 300SDI 250SDI Studio Strobe Flash Monolight",
+      "category": "electronic_3c110719edf2a0",
+      "category_id": "electronic_3c110719edf2a0",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08HKGXGML",
+      "product_name": "Western Digital 4TB WD Red Plus NAS Internal Hard Drive HDD - 5400 RPM, SATA 6 Gb/s, CMR, 64 MB Cache, 3.5\" - WD40EFRX",
+      "display_name": "Western Digital 4TB WD Red Plus NAS Internal Hard Drive HDD - 5400 RPM, SATA 6 Gb/s, CMR, 64 MB Cache, 3.5\" - WD40EFRX",
+      "category": "electronic_10b5c7dedcb573",
+      "category_id": "electronic_10b5c7dedcb573",
+      "review_count": 20
+    },
+    {
+      "product_id": "B01CL4CUI2",
+      "product_name": "(Old Model) Seagate 1TB Gaming SSHD SATA 8GB NAND SATA 6Gb/s 2.5-Inch Internal Bare Drive (ST1000LM014)",
+      "display_name": "(Old Model) Seagate 1TB Gaming SSHD SATA 8GB NAND SATA 6Gb/s 2.5-Inch Internal Bare Drive (ST1000LM014)",
+      "category": "electronic_10b5c7dedcb573",
+      "category_id": "electronic_10b5c7dedcb573",
+      "review_count": 20
+    },
+    {
+      "product_id": "B087XRCTLN",
+      "product_name": "Polaroid Originals Color Film For 600 - Double Pack, 16 Photos (4841)",
+      "display_name": "Polaroid Originals Color Film For 600 - Double Pack, 16 Photos (4841)",
+      "category": "electronic_6336e4ec72c4ec",
+      "category_id": "electronic_6336e4ec72c4ec",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0B92GNHPW",
+      "product_name": "Fujifilm instax Wide Instant Film, 20 Exposures, White, Old Packaging",
+      "display_name": "Fujifilm instax Wide Instant Film, 20 Exposures, White, Old Packaging",
+      "category": "electronic_6336e4ec72c4ec",
+      "category_id": "electronic_6336e4ec72c4ec",
+      "review_count": 20
+    },
+    {
+      "product_id": "B081J66FMF",
+      "product_name": "AmpliFi HD WiFi System by Ubiquiti Labs, Seamless Whole Home Wireless Internet Coverage, HD WiFi Router, 2 Mesh Points, 4 Gigabit Ethernet, 1 WAN Port, Ethernet Cable, Replaces Router & WiFi Extenders",
+      "display_name": "AmpliFi HD WiFi System by Ubiquiti Labs, Seamless Whole Home Wireless Internet Coverage, HD WiFi Router, 2 Mesh Points, 4 Gigabit Ethernet, 1 WAN Port, Ethernet Cable, Replaces Router & WiFi Extenders",
+      "category": "electronic_de3c5382aa0ed4",
+      "category_id": "electronic_de3c5382aa0ed4",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BLQHW3TH",
+      "product_name": "NETGEAR Orbi Whole Home Tri-Band Mesh WiFi 6 System (RBK653) Router with 2 Satellite Extenders, Coverage Up to 6,000 Square Feet, 40 Devices, AX3000 (Up to 3Gbps)",
+      "display_name": "NETGEAR Orbi Whole Home Tri-Band Mesh WiFi 6 System (RBK653) Router with 2 Satellite Extenders, Coverage Up to 6,000 Square Feet, 40 Devices, AX3000 (Up to 3Gbps)",
+      "category": "electronic_de3c5382aa0ed4",
+      "category_id": "electronic_de3c5382aa0ed4",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07W22QBH8",
+      "product_name": "Rosewill Wireless N300 PCI-E WiFi Adapter, 300 Mbps (2.4 GHz) PCI Express Network Card for PC",
+      "display_name": "Rosewill Wireless N300 PCI-E WiFi Adapter, 300 Mbps (2.4 GHz) PCI Express Network Card for PC",
+      "category": "electronic_2aed8d66c81de9",
+      "category_id": "electronic_2aed8d66c81de9",
+      "review_count": 20
+    },
+    {
+      "product_id": "B073R52Y2H",
+      "product_name": "TRENDnet 10 Gigabit PCIe Network Adapter, Converts A PCIe Slot Into A 10G Ethernet Port, Supports 802.1Q Vlan, Includes Standard & Low-Profile Brackets, PCIe 2.0, PCIe 3.0, Silver, TEG-10GECTX",
+      "display_name": "TRENDnet 10 Gigabit PCIe Network Adapter, Converts A PCIe Slot Into A 10G Ethernet Port, Supports 802.1Q Vlan, Includes Standard & Low-Profile Brackets, PCIe 2.0, PCIe 3.0, Silver, TEG-10GECTX",
+      "category": "electronic_2aed8d66c81de9",
+      "category_id": "electronic_2aed8d66c81de9",
+      "review_count": 20
+    },
+    {
+      "product_id": "B016XYQ3WK",
+      "product_name": "Ubiquiti Networks UniFi UAP-AC-PRO, 3dBi, 22dBm, 450Mbps, 3x3 @ 2. 4GHz & 3dBi, 22dBm, 1300Mbps, 3x3 @ 5GHz, 2xGigabit, 122m",
+      "display_name": "Ubiquiti Networks UniFi UAP-AC-PRO, 3dBi, 22dBm, 450Mbps, 3x3 @ 2. 4GHz & 3dBi, 22dBm, 1300Mbps, 3x3 @ 5GHz, 2xGigabit, 122m",
+      "category": "electronic_74a0aebab2ad27",
+      "category_id": "electronic_74a0aebab2ad27",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09B36NSFN",
+      "product_name": "NETGEAR Cloud Managed Wireless Access Point (WAX620PA) - WiFi 6 Dual-Band AX3600 Speed | Up to 256 Client Devices | 802.11ax | Insight Remote Management | PoE+ Powered or Included AC Adapter",
+      "display_name": "NETGEAR Cloud Managed Wireless Access Point (WAX620PA) - WiFi 6 Dual-Band AX3600 Speed | Up to 256 Client Devices | 802.11ax | Insight Remote Management | PoE+ Powered or Included AC Adapter",
+      "category": "electronic_74a0aebab2ad27",
+      "category_id": "electronic_74a0aebab2ad27",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00B6ZCNGM",
+      "product_name": "Inateck PCI-e to USB 3.0 (4 Ports) PCI Express Card and 15-Pin Power Connector, Red",
+      "display_name": "Inateck PCI-e to USB 3.0 (4 Ports) PCI Express Card and 15-Pin Power Connector, Red",
+      "category": "electronic_22ad2ad3004e05",
+      "category_id": "electronic_22ad2ad3004e05",
+      "review_count": 20
+    },
+    {
+      "product_id": "B007SJGGAE",
+      "product_name": "Anker® Uspeed PCI-E to USB 3.0 2 Port Express Card, with 1 USB 3.0 20-pin Connector and 5V 4 Pin Male Power Connector",
+      "display_name": "Anker® Uspeed PCI-E to USB 3.0 2 Port Express Card, with 1 USB 3.0 20-pin Connector and 5V 4 Pin Male Power Connector",
+      "category": "electronic_22ad2ad3004e05",
+      "category_id": "electronic_22ad2ad3004e05",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0060WDI5Q",
+      "product_name": "V7 Space Saving Ergonomic Spill Resistant 19 Key USB Numeric Keypad for Windows Desktop PC Notebook Laptop (KP0N1-7N0P) - Black",
+      "display_name": "V7 Space Saving Ergonomic Spill Resistant 19 Key USB Numeric Keypad for Windows Desktop PC Notebook Laptop (KP0N1-7N0P) - Black",
+      "category": "electronic_11b8e3f833033b",
+      "category_id": "electronic_11b8e3f833033b",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BBR5W8QS",
+      "product_name": "HoRiMe Bluetooth Number Pad, Rechargeable Wireless Numeric Keypad Slim 34-Keys Aluminum Number Keypad External Data Entry Compatible for MacBook, iMac Windows Surface Pro etc",
+      "display_name": "HoRiMe Bluetooth Number Pad, Rechargeable Wireless Numeric Keypad Slim 34-Keys Aluminum Number Keypad External Data Entry Compatible for MacBook, iMac Windows Surface Pro etc",
+      "category": "electronic_11b8e3f833033b",
+      "category_id": "electronic_11b8e3f833033b",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BR3MLGZZ",
+      "product_name": "Stylus Pen for iPad 9th&10th Generation-2X Fast Charge Active Pencil Compatible with 2018-2023 Apple iPad Pro11&12.9 inch, iPad Air 3/4/5,iPad 6-10,iPad Mini 5/6 Gen-Orange",
+      "display_name": "Stylus Pen for iPad 9th&10th Generation-2X Fast Charge Active Pencil Compatible with 2018-2023 Apple iPad Pro11&12.9 inch, iPad Air 3/4/5,iPad 6-10,iPad Mini 5/6 Gen-Orange",
+      "category": "electronic_f66056f2b7286b",
+      "category_id": "electronic_f66056f2b7286b",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07JG1VFBX",
+      "product_name": "Mixoo Smart Pen,Disc & Fiber Tip 2 in1 Series,Capacitive Stylus Tip,High Sensitivity & Precision,Stylus Pens for Touch Screens (Space Grey)",
+      "display_name": "Mixoo Smart Pen,Disc & Fiber Tip 2 in1 Series,Capacitive Stylus Tip,High Sensitivity & Precision,Stylus Pens for Touch Screens (Space Grey)",
+      "category": "electronic_f66056f2b7286b",
+      "category_id": "electronic_f66056f2b7286b",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0C617749R",
+      "product_name": "ELECOM EX-G Trackball Mouse, Wired, Thumb Control, Sculpted Ergonomic Design, 6-Button Function with Smooth Tracking, Ergonomic Design, Optical Gaming Sensor, Windows11, macOS (M-XT3URBK)",
+      "display_name": "ELECOM EX-G Trackball Mouse, Wired, Thumb Control, Sculpted Ergonomic Design, 6-Button Function with Smooth Tracking, Ergonomic Design, Optical Gaming Sensor, Windows11, macOS (M-XT3URBK)",
+      "category": "electronic_f8cbe2d3c9fec4",
+      "category_id": "electronic_f8cbe2d3c9fec4",
+      "review_count": 20
+    },
+    {
+      "product_id": "B093GFJXN5",
+      "product_name": "ELECOM DEFT PRO Trackball Mouse, Wired, Wireless, Bluetooth 3 Types Connection, Ergonomic Design, 8-Button Function, Red Ball, Windows11, MacOS (M-DPT1MRXBK)",
+      "display_name": "ELECOM DEFT PRO Trackball Mouse, Wired, Wireless, Bluetooth 3 Types Connection, Ergonomic Design, 8-Button Function, Red Ball, Windows11, MacOS (M-DPT1MRXBK)",
+      "category": "electronic_f8cbe2d3c9fec4",
+      "category_id": "electronic_f8cbe2d3c9fec4",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09HJ4LVWP",
+      "product_name": "StarTech.com StarTech.com 1-Port 10/100 Mbps Parallel Network Print Server - Fast Centronics Ethernet Printer Server Adapter - Windows 10 (PM1115P2)",
+      "display_name": "StarTech.com StarTech.com 1-Port 10/100 Mbps Parallel Network Print Server - Fast Centronics Ethernet Printer Server Adapter - Windows 10 (PM1115P2)",
+      "category": "electronic_56226c20c50ad7",
+      "category_id": "electronic_56226c20c50ad7",
+      "review_count": 20
+    },
+    {
+      "product_id": "B000EUJ1PQ",
+      "product_name": "D-Link DPR-1260 RangeBooster G Multifunction Print Server",
+      "display_name": "D-Link DPR-1260 RangeBooster G Multifunction Print Server",
+      "category": "electronic_56226c20c50ad7",
+      "category_id": "electronic_56226c20c50ad7",
+      "review_count": 20
+    },
+    {
+      "product_id": "B009KYWL0O",
+      "product_name": "Transcend 2 GB 133x CompactFlash Memory Card TS2GCF133",
+      "display_name": "Transcend 2 GB 133x CompactFlash Memory Card TS2GCF133",
+      "category": "electronic_db1b1bc4ebf434",
+      "category_id": "electronic_db1b1bc4ebf434",
+      "review_count": 20
+    },
+    {
+      "product_id": "B002N694A6",
+      "product_name": "Sandisk 8GB Extreme CF memory card - UDMA 60MB/s 400x (SDCFX-008G-A61, Retail Package)",
+      "display_name": "Sandisk 8GB Extreme CF memory card - UDMA 60MB/s 400x (SDCFX-008G-A61, Retail Package)",
+      "category": "electronic_db1b1bc4ebf434",
+      "category_id": "electronic_db1b1bc4ebf434",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08QW5WT92",
+      "product_name": "Venterior Portable Fish Finder Kayak Ice Fishing Gear Handheld Sonar Depth Finder",
+      "display_name": "【多款式商品頁】Venterior Portable Fish Finder Kayak Ice Fishing Gear Handheld Sonar Depth Finder",
+      "category": "electronic_a2fe44aabe4e7f",
+      "category_id": "electronic_a2fe44aabe4e7f",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0B17KRCJ1",
+      "product_name": "Lowrance HOOK Reveal 5 SplitShot - 5-inch Fish Finder with SplitShot Transducer, Preloaded C-MAP US Inland Mapping",
+      "display_name": "【多款式商品頁】Lowrance HOOK Reveal 5 SplitShot - 5-inch Fish Finder with SplitShot Transducer, Preloaded C-MAP US Inland Mapping",
+      "category": "electronic_a2fe44aabe4e7f",
+      "category_id": "electronic_a2fe44aabe4e7f",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BJV6J7NS",
+      "product_name": "TP-Link Powerline Ethernet Adapter Starter Kit - AV1000 Gigabit Port, Plug&Play, Ethernet Over Power, Nano Size, Ideal for Smart TV, Online Gaming, Wired Connection Only (TL-PA7017 KIT)",
+      "display_name": "【多款式商品頁】TP-Link Powerline Ethernet Adapter Starter Kit - AV1000 Gigabit Port, Plug&Play, Ethernet Over Power, Nano Size, Ideal for Smart TV, Online Gaming, Wired Connection Only (TL-PA7017 KIT)",
+      "category": "electronic_59aec3e6d63a14",
+      "category_id": "electronic_59aec3e6d63a14",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0937GW8R9",
+      "product_name": "Zyxel AV2000 Powerline Ethernet Adapter Kit | Pass-Thru Power | Plug & Play | MIMO | HomePlug AV2 | 2 x GbE | Ideal for Smart TVs, On-Line Games, 4K Streaming | Brown Box Package | PLA5456BBKIT",
+      "display_name": "【多款式商品頁】Zyxel AV2000 Powerline Ethernet Adapter Kit | Pass-Thru Power | Plug & Play | MIMO | HomePlug AV2 | 2 x GbE | Ideal for Smart TVs, On-Line Games, 4K Streaming | Brown Box Package | PLA5456BBKIT",
+      "category": "electronic_59aec3e6d63a14",
+      "category_id": "electronic_59aec3e6d63a14",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07777GY34",
+      "product_name": "Dayton Audio T652-AIR Dual 6-1/2\" 2-Way Tower Speaker Pair with AMT Tweeter",
+      "display_name": "Dayton Audio T652-AIR Dual 6-1/2\" 2-Way Tower Speaker Pair with AMT Tweeter",
+      "category": "electronic_22cd11ce53069e",
+      "category_id": "electronic_22cd11ce53069e",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0763MRVRG",
+      "product_name": "Klipsch R-28PF Surround Powerful Floor Standing Speaker | Set of 2 - Black",
+      "display_name": "Klipsch R-28PF Surround Powerful Floor Standing Speaker | Set of 2 - Black",
+      "category": "electronic_22cd11ce53069e",
+      "category_id": "electronic_22cd11ce53069e",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0B784TWR4",
+      "product_name": "HomeSweety GPS Tracker for Vehicles, Mini Magnetic GPS Real time Car Locator, Full USA Coverage, No Monthly Fee, Long Standby GSM SIM GPS Tracker for Vehicle/Car/Person Model 2022B, Black",
+      "display_name": "【多款式商品頁】HomeSweety GPS Tracker for Vehicles, Mini Magnetic GPS Real time Car Locator, Full USA Coverage, No Monthly Fee, Long Standby GSM SIM GPS Tracker for Vehicle/Car/Person Model 2022B, Black",
+      "category": "electronic_262f0de86da014",
+      "category_id": "electronic_262f0de86da014",
+      "review_count": 20
+    },
+    {
+      "product_id": "B01KJS55JS",
+      "product_name": "XCSOURCE Vehicle GPS Tracker Real Time GPS Tracking Motorcycle Car Bike Antitheft AH207",
+      "display_name": "XCSOURCE Vehicle GPS Tracker Real Time GPS Tracking Motorcycle Car Bike Antitheft AH207",
+      "category": "electronic_262f0de86da014",
+      "category_id": "electronic_262f0de86da014",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09NWDSHT3",
+      "product_name": "AmScope M150C-I 40X-1000X All-Metal Optical Glass Lenses Cordless LED Student Biological Compound Microscope",
+      "display_name": "AmScope M150C-I 40X-1000X All-Metal Optical Glass Lenses Cordless LED Student Biological Compound Microscope",
+      "category": "electronic_9a2dd26783f90c",
+      "category_id": "electronic_9a2dd26783f90c",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07G93MM6Y",
+      "product_name": "National Optical 40X-1000X Compound Microscope Set with Slides for Students and Kids Biology Cordless Beginner Microscope All Metal",
+      "display_name": "National Optical 40X-1000X Compound Microscope Set with Slides for Students and Kids Biology Cordless Beginner Microscope All Metal",
+      "category": "electronic_9a2dd26783f90c",
+      "category_id": "electronic_9a2dd26783f90c",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0085JBI6S",
+      "product_name": "SainSonic Zodiac GX-30 3D Glasses Active Shutter 144Hz Rechargeable for All DLP-Link Ready Projectors, BenQ, Optoma, Dell, Mitsubishi, Samsung, Acer, Vivitek, NEC, Sharp, ViewSonic, Black",
+      "display_name": "SainSonic Zodiac GX-30 3D Glasses Active Shutter 144Hz Rechargeable for All DLP-Link Ready Projectors, BenQ, Optoma, Dell, Mitsubishi, Samsung, Acer, Vivitek, NEC, Sharp, ViewSonic, Black",
+      "category": "electronic_797e68c888ff6f",
+      "category_id": "electronic_797e68c888ff6f",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BN3QP4J8",
+      "product_name": "144Hz DLP Link 3D Glasses, Rechargeable 3D Active Shutter Glasses for All DLP-Link 3D Projectors, Can't Used for TVs, Compatible with BenQ, Optoma, Dell, Acer, Viewsonic DLP Projector (Blue- 2 Pack)",
+      "display_name": "【多款式商品頁】144Hz DLP Link 3D Glasses, Rechargeable 3D Active Shutter Glasses for All DLP-Link 3D Projectors, Can't Used for TVs, Compatible with BenQ, Optoma, Dell, Acer, Viewsonic DLP Projector (Blue- 2 Pack)",
+      "category": "electronic_797e68c888ff6f",
+      "category_id": "electronic_797e68c888ff6f",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00OT7HSBO",
+      "product_name": "EBL 12 Bay LCD Universal Battery Charger for Rechargeable AA AAA 9V NIMH NICD Batteries",
+      "display_name": "EBL 12 Bay LCD Universal Battery Charger for Rechargeable AA AAA 9V NIMH NICD Batteries",
+      "category": "electronic_796180c04dccea",
+      "category_id": "electronic_796180c04dccea",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0B4682QQQ",
+      "product_name": "EBL LCD Battery Charger Smart Individual 907 AA AAA Rechargeable Battery Charger for Ni-MH Ni-CD Rechargeable Batteries",
+      "display_name": "【多款式商品頁】EBL LCD Battery Charger Smart Individual 907 AA AAA Rechargeable Battery Charger for Ni-MH Ni-CD Rechargeable Batteries",
+      "category": "electronic_796180c04dccea",
+      "category_id": "electronic_796180c04dccea",
+      "review_count": 20
+    },
+    {
+      "product_id": "B01MZGMCF1",
+      "product_name": "CyberPower P4WSU Professional Surge Protector, 900J/125V, 4 Swivel Outlets, 4 USB Charge Ports, Wall Tap Design, White",
+      "display_name": "【多款式商品頁】CyberPower P4WSU Professional Surge Protector, 900J/125V, 4 Swivel Outlets, 4 USB Charge Ports, Wall Tap Design, White",
+      "category": "electronic_ff5f2a66e718ea",
+      "category_id": "electronic_ff5f2a66e718ea",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09CGC842P",
+      "product_name": "ECHOGEAR On-Wall Surge Protector with 6 Pivoting AC Outlets & 1080 Joules of Surge Protection - Low Profile Design Installs Over Existing Outlets to Protect Your Gear (Black)",
+      "display_name": "ECHOGEAR On-Wall Surge Protector with 6 Pivoting AC Outlets & 1080 Joules of Surge Protection - Low Profile Design Installs Over Existing Outlets to Protect Your Gear (Black)",
+      "category": "electronic_ff5f2a66e718ea",
+      "category_id": "electronic_ff5f2a66e718ea",
+      "review_count": 20
+    },
+    {
+      "product_id": "B074D5QYPN",
+      "product_name": "Kandle by Ozeri II Book Light -- LED Reading Light Designed for Books and eReaders.",
+      "display_name": "【多款式商品頁】Kandle by Ozeri II Book Light -- LED Reading Light Designed for Books and eReaders.",
+      "category": "electronic_eb8309908bd95a",
+      "category_id": "electronic_eb8309908bd95a",
+      "review_count": 20
+    },
+    {
+      "product_id": "B007TYW68Y",
+      "product_name": "Compact LED Reading Light for Kindle",
+      "display_name": "Compact LED Reading Light for Kindle",
+      "category": "electronic_eb8309908bd95a",
+      "category_id": "electronic_eb8309908bd95a",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00CRXZNXC",
+      "product_name": "Lenovo C540 23-Inch All-In-One Desktop (Black/Brushed Aluminum) (Discontinued by Manufacturer)",
+      "display_name": "Lenovo C540 23-Inch All-In-One Desktop (Black/Brushed Aluminum) (Discontinued by Manufacturer)",
+      "category": "electronic_7bfa3abdaab45e",
+      "category_id": "electronic_7bfa3abdaab45e",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00IU24NI0",
+      "product_name": "Dell Inspiron 3048 i3048-4286BLK 20-Inch All-in-One Touchscreen Desktop (Discontinued by Manufacturer)",
+      "display_name": "Dell Inspiron 3048 i3048-4286BLK 20-Inch All-in-One Touchscreen Desktop (Discontinued by Manufacturer)",
+      "category": "electronic_7bfa3abdaab45e",
+      "category_id": "electronic_7bfa3abdaab45e",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0044D1788",
+      "product_name": "Infinity Primus PC351 Three-way dual 5-1/4-Inch 3-way Center-Channel loudspeaker(Black)",
+      "display_name": "Infinity Primus PC351 Three-way dual 5-1/4-Inch 3-way Center-Channel loudspeaker(Black)",
+      "category": "electronic_2abc745695cea0",
+      "category_id": "electronic_2abc745695cea0",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00N1RX7AE",
+      "product_name": "Pioneer Elite SP-EC73 Andrew Jones Home Audio Center Channel Speaker",
+      "display_name": "【多款式商品頁】Pioneer Elite SP-EC73 Andrew Jones Home Audio Center Channel Speaker",
+      "category": "electronic_2abc745695cea0",
+      "category_id": "electronic_2abc745695cea0",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0002EMY9Y",
+      "product_name": "Nikon SB-600 Speedlight Flash for Nikon Digital SLR Cameras",
+      "display_name": "Nikon SB-600 Speedlight Flash for Nikon Digital SLR Cameras",
+      "category": "electronic_92a3fa79bc3153",
+      "category_id": "electronic_92a3fa79bc3153",
+      "review_count": 20
+    },
+    {
+      "product_id": "B009CQKGSO",
+      "product_name": "CE Compass Yongnuo Professional YN-568EX Wireless TTL Flash Speedlite Speedlight for Nikon D700 D3 D3s D3x D2x D300 D300S D7000 D90 D80 D70 D70S D60 D3000 D3100",
+      "display_name": "CE Compass Yongnuo Professional YN-568EX Wireless TTL Flash Speedlite Speedlight for Nikon D700 D3 D3s D3x D2x D300 D300S D7000 D90 D80 D70 D70S D60 D3000 D3100",
+      "category": "electronic_92a3fa79bc3153",
+      "category_id": "electronic_92a3fa79bc3153",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07FPB9SB1",
+      "product_name": "Acer Chromebook R 13 Convertible, 13.3-inch Full HD Touch, MediaTek MT8173C, 4GB LPDDR3, 32GB, Chrome, CB5-312T-K5X4",
+      "display_name": "Acer Chromebook R 13 Convertible, 13.3-inch Full HD Touch, MediaTek MT8173C, 4GB LPDDR3, 32GB, Chrome, CB5-312T-K5X4",
+      "category": "electronic_b3654ae19d5327",
+      "category_id": "electronic_b3654ae19d5327",
+      "review_count": 20
+    },
+    {
+      "product_id": "B009QV1GT8",
+      "product_name": "ASUS Taichi 21-DH71 11-Inch Convertible 2in1 (OLD VERSION)",
+      "display_name": "【多款式商品頁】ASUS Taichi 21-DH71 11-Inch Convertible 2in1 (OLD VERSION)",
+      "category": "electronic_b3654ae19d5327",
+      "category_id": "electronic_b3654ae19d5327",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0013IWYHU",
+      "product_name": "Logitech Squeezebox Duet Network Music System (Discontinued by Manufacturer)",
+      "display_name": "Logitech Squeezebox Duet Network Music System (Discontinued by Manufacturer)",
+      "category": "electronic_a6d623ee84da22",
+      "category_id": "electronic_a6d623ee84da22",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07JW73MB2",
+      "product_name": "Ocean Digital WiFi/FM Internet Radio WR230S Alarm Clock Radio with Bluetooth Receiver & Ethernet Port, Stereo Speakers, Line Out, Aux in, 20,000+ Stations, 2.4\" Color Display- Black in Wooden Case",
+      "display_name": "Ocean Digital WiFi/FM Internet Radio WR230S Alarm Clock Radio with Bluetooth Receiver & Ethernet Port, Stereo Speakers, Line Out, Aux in, 20,000+ Stations, 2.4\" Color Display- Black in Wooden Case",
+      "category": "electronic_a6d623ee84da22",
+      "category_id": "electronic_a6d623ee84da22",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08RK49MGH",
+      "product_name": "LimoStudio 16\" x 16\" Table Top Photography Studio LED Light Box, Photo Shooting Tent Kit with LED Lighting, Complete Tripod for Camera, AGG349",
+      "display_name": "【多款式商品頁】LimoStudio 16\" x 16\" Table Top Photography Studio LED Light Box, Photo Shooting Tent Kit with LED Lighting, Complete Tripod for Camera, AGG349",
+      "category": "electronic_beb338dc513d6f",
+      "category_id": "electronic_beb338dc513d6f",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08W3WBM5V",
+      "product_name": "Photo Light Box, SAMTIAN 100x100x100CM Portable Folding Studio Box Professional Tabletop Photography Lighting Kit 4 Colors Backdrops LED Lights Adjustable Brightness 15000LM",
+      "display_name": "【多款式商品頁】Photo Light Box, SAMTIAN 100x100x100CM Portable Folding Studio Box Professional Tabletop Photography Lighting Kit 4 Colors Backdrops LED Lights Adjustable Brightness 15000LM",
+      "category": "electronic_beb338dc513d6f",
+      "category_id": "electronic_beb338dc513d6f",
+      "review_count": 20
+    },
+    {
+      "product_id": "B006PU81QE",
+      "product_name": "AVerMedia AVerTV Volar Hybrid Q, USB TV Tuner, ATSC, Clear QAM HDTV & FM Radio, Supports Windows 10 (H837)",
+      "display_name": "AVerMedia AVerTV Volar Hybrid Q, USB TV Tuner, ATSC, Clear QAM HDTV & FM Radio, Supports Windows 10 (H837)",
+      "category": "electronic_e37994ea57758b",
+      "category_id": "electronic_e37994ea57758b",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07WLC2CPP",
+      "product_name": "MyGica U2386 Hybrid USB TV Tuner Stick, Digital ATSC + Analog NTSC + Clear AQM HDTV Receiver with DVR Recorder for Your Windows PC",
+      "display_name": "【多款式商品頁】MyGica U2386 Hybrid USB TV Tuner Stick, Digital ATSC + Analog NTSC + Clear AQM HDTV Receiver with DVR Recorder for Your Windows PC",
+      "category": "electronic_e37994ea57758b",
+      "category_id": "electronic_e37994ea57758b",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00BOGOT4M",
+      "product_name": "StudioFX 40\" Ball Bearing Pro DSLR Camera Slider Dolly Track Video Stabilizer",
+      "display_name": "StudioFX 40\" Ball Bearing Pro DSLR Camera Slider Dolly Track Video Stabilizer",
+      "category": "electronic_0a12eaefbb8895",
+      "category_id": "electronic_0a12eaefbb8895",
+      "review_count": 20
+    },
+    {
+      "product_id": "B081DPSTFJ",
+      "product_name": "Neewer Aluminum Alloy Camera Track Slider Video Stabilizer Rail with 4 Bearings for DSLR Camera DV Video Camcorder Film Photography, Loads up to 17.5 pounds/8 kilograms (100cm)",
+      "display_name": "【多款式商品頁】Neewer Aluminum Alloy Camera Track Slider Video Stabilizer Rail with 4 Bearings for DSLR Camera DV Video Camcorder Film Photography, Loads up to 17.5 pounds/8 kilograms (100cm)",
+      "category": "electronic_0a12eaefbb8895",
+      "category_id": "electronic_0a12eaefbb8895",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08PV9K4Q2",
+      "product_name": "COLORCORAL Vacuum Dust Cleaner Rechargeable Computer Vacuum Keyboard Cleaner for Keyboard Dusting Portable Mini Vacuum Cleaner for Car Interior Detailing Home and Office Dust Cleaning",
+      "display_name": "【多款式商品頁】COLORCORAL Vacuum Dust Cleaner Rechargeable Computer Vacuum Keyboard Cleaner for Keyboard Dusting Portable Mini Vacuum Cleaner for Car Interior Detailing Home and Office Dust Cleaning",
+      "category": "electronic_e8f9ba3aa0a9c3",
+      "category_id": "electronic_e8f9ba3aa0a9c3",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BVB9MRK1",
+      "product_name": "HONKYOB Keyboard Vacuum Cleaner Mini Vacuum Cleaner Rechargeable Cordless Vacuum Desk Vacuum Cleaner Computer Vacuum Cleaners with LED Light for Cleaning Dust,Hair,Crumbs,Car, Sewing Machine(H043)",
+      "display_name": "【多款式商品頁】HONKYOB Keyboard Vacuum Cleaner Mini Vacuum Cleaner Rechargeable Cordless Vacuum Desk Vacuum Cleaner Computer Vacuum Cleaners with LED Light for Cleaning Dust,Hair,Crumbs,Car, Sewing Machine(H043)",
+      "category": "electronic_e8f9ba3aa0a9c3",
+      "category_id": "electronic_e8f9ba3aa0a9c3",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07W7WFT15",
+      "product_name": "Sirui K-30X Ball Head",
+      "display_name": "【多款式商品頁】Sirui K-30X Ball Head",
+      "category": "electronic_d1d82f233ede88",
+      "category_id": "electronic_d1d82f233ede88",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0047FCQL0",
+      "product_name": "Tripod Monopod Metal BALL HEAD Quick Release Plate By Fancierstudio 002H",
+      "display_name": "Tripod Monopod Metal BALL HEAD Quick Release Plate By Fancierstudio 002H",
+      "category": "electronic_d1d82f233ede88",
+      "category_id": "electronic_d1d82f233ede88",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07S4KJV6W",
+      "product_name": "VersionTECH. Mini Handheld Fan, USB Desk Fan, Small Personal Portable Table Fan with USB Rechargeable Battery Operated Cooling Folding Electric Fan for Travel Office Room Household Black",
+      "display_name": "【多款式商品頁】VersionTECH. Mini Handheld Fan, USB Desk Fan, Small Personal Portable Table Fan with USB Rechargeable Battery Operated Cooling Folding Electric Fan for Travel Office Room Household Black",
+      "category": "electronic_3b363fb125c8f2",
+      "category_id": "electronic_3b363fb125c8f2",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BY6CLBWM",
+      "product_name": "Viniper Portable Rechargeable Fan, Small Desk Fan : 3 Speeds & about 8-24 Hours Longer Working, 180° Rotation, Portable Desktop Fan Small but Mighty, Strong Wind (White, Light Black Blade)",
+      "display_name": "【多款式商品頁】Viniper Portable Rechargeable Fan, Small Desk Fan : 3 Speeds & about 8-24 Hours Longer Working, 180° Rotation, Portable Desktop Fan Small but Mighty, Strong Wind (White, Light Black Blade)",
+      "category": "electronic_3b363fb125c8f2",
+      "category_id": "electronic_3b363fb125c8f2",
+      "review_count": 20
+    },
+    {
+      "product_id": "B01H5T2V9G",
+      "product_name": "Benro Aluminum 4 Series Flip-Lock Video Monopod Kit w/ 3-Foot Articulating Base and S6 Video Head (A48FDS6)",
+      "display_name": "【多款式商品頁】Benro Aluminum 4 Series Flip-Lock Video Monopod Kit w/ 3-Foot Articulating Base and S6 Video Head (A48FDS6)",
+      "category": "electronic_7c0ab986764922",
+      "category_id": "electronic_7c0ab986764922",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09BRBYNC7",
+      "product_name": "Manfrotto Video Monopod XPRO+, 4-Section Aluminium Camera and Video Support Rod with Fluid Base, Photography Accessories for Content Creation, Video, Vlogging",
+      "display_name": "【多款式商品頁】Manfrotto Video Monopod XPRO+, 4-Section Aluminium Camera and Video Support Rod with Fluid Base, Photography Accessories for Content Creation, Video, Vlogging",
+      "category": "electronic_7c0ab986764922",
+      "category_id": "electronic_7c0ab986764922",
+      "review_count": 20
+    },
+    {
+      "product_id": "B094NDM6ZH",
+      "product_name": "SABRENT 2.5 Inch SATA to USB 3.0 Tool Free Clear External Hard Drive Enclosure [Optimized for SSD, Supports UASP SATA III] (EC-OCUB)",
+      "display_name": "【多款式商品頁】SABRENT 2.5 Inch SATA to USB 3.0 Tool Free Clear External Hard Drive Enclosure [Optimized for SSD, Supports UASP SATA III] (EC-OCUB)",
+      "category": "electronic_cc45a009c20b37",
+      "category_id": "electronic_cc45a009c20b37",
+      "review_count": 20
+    },
+    {
+      "product_id": "B074WX654Z",
+      "product_name": "Vantec NexStar Gx USB 3.1 Gen 2 Type-C 2.5” SATA SSD/HDD Enclosure for 9.5mm & 7mm Height Drive; Comes with C to C and C to A Cable; Aluminum Casing; (NST-271C31-BK)",
+      "display_name": "【多款式商品頁】Vantec NexStar Gx USB 3.1 Gen 2 Type-C 2.5” SATA SSD/HDD Enclosure for 9.5mm & 7mm Height Drive; Comes with C to C and C to A Cable; Aluminum Casing; (NST-271C31-BK)",
+      "category": "electronic_cc45a009c20b37",
+      "category_id": "electronic_cc45a009c20b37",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07TT95HRL",
+      "product_name": "Orion 08711 Shorty 1.25-Inch 2x Barlow Lens (Black), Single",
+      "display_name": "Orion 08711 Shorty 1.25-Inch 2x Barlow Lens (Black), Single",
+      "category": "electronic_0c4e5366312b89",
+      "category_id": "electronic_0c4e5366312b89",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0791YDCCF",
+      "product_name": "Astromania 2\" ED 2X Dual Power Telescope Barlow Lens for Telescopes",
+      "display_name": "【多款式商品頁】Astromania 2\" ED 2X Dual Power Telescope Barlow Lens for Telescopes",
+      "category": "electronic_0c4e5366312b89",
+      "category_id": "electronic_0c4e5366312b89",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09ZBJKPX1",
+      "product_name": "VIVO Extra Tall Single Monitor Desk Mount Stand 39 inch Pole, Features Full Adjustability - Tilt and Articulation, Holds 13 to 32 inch Screens up to 22 lbs with VESA Mounting, White, STAND-V011W",
+      "display_name": "【多款式商品頁】VIVO Extra Tall Single Monitor Desk Mount Stand 39 inch Pole, Features Full Adjustability - Tilt and Articulation, Holds 13 to 32 inch Screens up to 22 lbs with VESA Mounting, White, STAND-V011W",
+      "category": "electronic_b1ea5ab88a2fb0",
+      "category_id": "electronic_b1ea5ab88a2fb0",
+      "review_count": 20
+    },
+    {
+      "product_id": "B082MLVXRR",
+      "product_name": "Ergear Dual Monitor Stand for 13 to 32 inch, Heavy Duty Fully Adjustable, Mount Fits up to 17.6 lbs per Arm, EGCM1",
+      "display_name": "Ergear Dual Monitor Stand for 13 to 32 inch, Heavy Duty Fully Adjustable, Mount Fits up to 17.6 lbs per Arm, EGCM1",
+      "category": "electronic_b1ea5ab88a2fb0",
+      "category_id": "electronic_b1ea5ab88a2fb0",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00LJX4VUW",
+      "product_name": "Fujifilm Quick Snap Waterproof 35mm Single Use Camera, 4 Pack (Blue/Green/White)",
+      "display_name": "Fujifilm Quick Snap Waterproof 35mm Single Use Camera, 4 Pack (Blue/Green/White)",
+      "category": "electronic_d4e95406e2c0b7",
+      "category_id": "electronic_d4e95406e2c0b7",
+      "review_count": 20
+    },
+    {
+      "product_id": "B010VWH98M",
+      "product_name": "Fujifilm QuickSnap Flash 400 Disposable 35mm Camera 27 exposures (Pack of 4)",
+      "display_name": "Fujifilm QuickSnap Flash 400 Disposable 35mm Camera 27 exposures (Pack of 4)",
+      "category": "electronic_d4e95406e2c0b7",
+      "category_id": "electronic_d4e95406e2c0b7",
+      "review_count": 20
+    },
+    {
+      "product_id": "B01G6KC15E",
+      "product_name": "Koss Communications USB Headset with Microphone (CS100-USB),White",
+      "display_name": "【多款式商品頁】Koss Communications USB Headset with Microphone (CS100-USB),White",
+      "category": "electronic_e57001ecba7226",
+      "category_id": "electronic_e57001ecba7226",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08D7JGLXV",
+      "product_name": "Jabra Evolve 40 MS Professional Wired Headset, Mono – Telephone Headset for Greater Productivity, Superior Sound for Calls and Music, 3.5mm Jack/USB Connection, All-Day Comfort Design, MS Optimized",
+      "display_name": "【多款式商品頁】Jabra Evolve 40 MS Professional Wired Headset, Mono – Telephone Headset for Greater Productivity, Superior Sound for Calls and Music, 3.5mm Jack/USB Connection, All-Day Comfort Design, MS Optimized",
+      "category": "electronic_e57001ecba7226",
+      "category_id": "electronic_e57001ecba7226",
+      "review_count": 20
+    },
+    {
+      "product_id": "B010053574",
+      "product_name": "‘Captain Jaws Flex Clamp Mount with Adjustable Neck for Gopro Hero Sport Video Camera (red)",
+      "display_name": "‘Captain Jaws Flex Clamp Mount with Adjustable Neck for Gopro Hero Sport Video Camera (red)",
+      "category": "electronic_df0648ec5424e3",
+      "category_id": "electronic_df0648ec5424e3",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00JCT2XEQ",
+      "product_name": "Handlebar Bike Mount for GoPro Cameras -Perfect Seatpost/Clamp for Bicycles & More -with Metal Screws + 3-Way Adjustable Pivot Arm -Fits All Go Pro Models, HERO4, HERO3+ Black Edition",
+      "display_name": "Handlebar Bike Mount for GoPro Cameras -Perfect Seatpost/Clamp for Bicycles & More -with Metal Screws + 3-Way Adjustable Pivot Arm -Fits All Go Pro Models, HERO4, HERO3+ Black Edition",
+      "category": "electronic_df0648ec5424e3",
+      "category_id": "electronic_df0648ec5424e3",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0BFCBMG7S",
+      "product_name": "XPOWER A-2 Cyber Duster Electric Air Duster for Dusting, Drying, Inflating, Car Detailing, Computer, Leaf Blowing, 90 CFM, 7 Nozzles + 2 Brushes, High Performance Motor, Eco-Friendly, Navy Blue",
+      "display_name": "【多款式商品頁】XPOWER A-2 Cyber Duster Electric Air Duster for Dusting, Drying, Inflating, Car Detailing, Computer, Leaf Blowing, 90 CFM, 7 Nozzles + 2 Brushes, High Performance Motor, Eco-Friendly, Navy Blue",
+      "category": "electronic_5dd3dafdeeb308",
+      "category_id": "electronic_5dd3dafdeeb308",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08FQTH839",
+      "product_name": "EasyGoProducts Durable ABS Plastic Electric High Compressed Air Duster - Computer Cleaner Blower - Keyboard Cleaner - Electronic Devices and Laptop Cleaner - Replaces Compressed Air Cans-RED",
+      "display_name": "【多款式商品頁】EasyGoProducts Durable ABS Plastic Electric High Compressed Air Duster - Computer Cleaner Blower - Keyboard Cleaner - Electronic Devices and Laptop Cleaner - Replaces Compressed Air Cans-RED",
+      "category": "electronic_5dd3dafdeeb308",
+      "category_id": "electronic_5dd3dafdeeb308",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09XD3YPDF",
+      "product_name": "JJC Intervalometer Timer Remote Control Shutter Release for Sony A6000 A6100 A6600 A6500 A6400 A6300 A1 A7 A7II A7III A7IV A7R V IV A7RIII II A7S II A7SIII A9 ZV-1 RX100 VII VI V VA IV RX10 IV & More",
+      "display_name": "【多款式商品頁】JJC Intervalometer Timer Remote Control Shutter Release for Sony A6000 A6100 A6600 A6500 A6400 A6300 A1 A7 A7II A7III A7IV A7R V IV A7RIII II A7S II A7SIII A9 ZV-1 RX100 VII VI V VA IV RX10 IV & More",
+      "category": "electronic_96db16e6762d24",
+      "category_id": "electronic_96db16e6762d24",
+      "review_count": 20
+    },
+    {
+      "product_id": "B092D9S8SP",
+      "product_name": "Pixel Pro Digital Camera 100M Wireless Shutter Remote Control Release for Canon EOS 1D 1Ds Mark II III IV 5D Mark II 7D 50D 40D 30D 20D 10D",
+      "display_name": "【多款式商品頁】Pixel Pro Digital Camera 100M Wireless Shutter Remote Control Release for Canon EOS 1D 1Ds Mark II III IV 5D Mark II 7D 50D 40D 30D 20D 10D",
+      "category": "electronic_96db16e6762d24",
+      "category_id": "electronic_96db16e6762d24",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07Z9J861F",
+      "product_name": "ARCTIC Accelero Xtreme IV - Graphics Card Cooler, High End VGA Cooler with 300 Watts Cooling Capactiy, three 92 mm PWM Fans",
+      "display_name": "【多款式商品頁】ARCTIC Accelero Xtreme IV - Graphics Card Cooler, High End VGA Cooler with 300 Watts Cooling Capactiy, three 92 mm PWM Fans",
+      "category": "electronic_10e0a3f06f212a",
+      "category_id": "electronic_10e0a3f06f212a",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08NV82VDJ",
+      "product_name": "PCI Slot Fan Dual 90mm 92mm GPU Cooler Graphic Card Fans for Video Card VGA Cooler Compatible with DIY Mining Rig Set Up GTX960 Nvidia k80 RX580 590 RTX 2060 2070 2080 EVGA 2080ti 1050ti AMD R9 280",
+      "display_name": "【多款式商品頁】PCI Slot Fan Dual 90mm 92mm GPU Cooler Graphic Card Fans for Video Card VGA Cooler Compatible with DIY Mining Rig Set Up GTX960 Nvidia k80 RX580 590 RTX 2060 2070 2080 EVGA 2080ti 1050ti AMD R9 280",
+      "category": "electronic_10e0a3f06f212a",
+      "category_id": "electronic_10e0a3f06f212a",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0067HXDE0",
+      "product_name": "Tiffen 72mm Neutral Density 0.9 Filter",
+      "display_name": "【多款式商品頁】Tiffen 72mm Neutral Density 0.9 Filter",
+      "category": "electronic_e3746cf26ce4f0",
+      "category_id": "electronic_e3746cf26ce4f0",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00AOHDSQ2",
+      "product_name": "Hoya 72mm Neutral Density ND-400 X, 9 Stop Multi-Coated Glass Filter",
+      "display_name": "【多款式商品頁】Hoya 72mm Neutral Density ND-400 X, 9 Stop Multi-Coated Glass Filter",
+      "category": "electronic_e3746cf26ce4f0",
+      "category_id": "electronic_e3746cf26ce4f0",
+      "review_count": 20
+    },
+    {
+      "product_id": "B004FLU32U",
+      "product_name": "niceeshop Black 3.5 Inch 1.44MB USB 2.0 Portable External Floppy Disk Drive for Laptop Desktop",
+      "display_name": "niceeshop Black 3.5 Inch 1.44MB USB 2.0 Portable External Floppy Disk Drive for Laptop Desktop",
+      "category": "electronic_7da305b8fe3f90",
+      "category_id": "electronic_7da305b8fe3f90",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00006B938",
+      "product_name": "LaCie 706018 USB Ext Floppy Disk Drive",
+      "display_name": "LaCie 706018 USB Ext Floppy Disk Drive",
+      "category": "electronic_7da305b8fe3f90",
+      "category_id": "electronic_7da305b8fe3f90",
+      "review_count": 20
+    },
+    {
+      "product_id": "B015ILEN80",
+      "product_name": "Amazon Basics Circular Polarizer Camera Lens Filter - 67 mm",
+      "display_name": "【多款式商品頁】Amazon Basics Circular Polarizer Camera Lens Filter - 67 mm",
+      "category": "electronic_5226e44b68050a",
+      "category_id": "electronic_5226e44b68050a",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0023NVS1C",
+      "product_name": "Hoya 46mm Circular Polarizing Screw-in Filter",
+      "display_name": "【多款式商品頁】Hoya 46mm Circular Polarizing Screw-in Filter",
+      "category": "electronic_5226e44b68050a",
+      "category_id": "electronic_5226e44b68050a",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07TZP1SD3",
+      "product_name": "Corsair Air Series AF120 LED Quiet Edition High Airflow Fan Twin Pack - White",
+      "display_name": "【多款式商品頁】Corsair Air Series AF120 LED Quiet Edition High Airflow Fan Twin Pack - White",
+      "category": "electronic_4232746b2cafea",
+      "category_id": "electronic_4232746b2cafea",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0083UXMFO",
+      "product_name": "Antec TriCool 80mm DBB Cooling Fan with 3-Speed Switch",
+      "display_name": "【多款式商品頁】Antec TriCool 80mm DBB Cooling Fan with 3-Speed Switch",
+      "category": "electronic_4232746b2cafea",
+      "category_id": "electronic_4232746b2cafea",
+      "review_count": 20
+    },
+    {
+      "product_id": "B015IYIFTU",
+      "product_name": "Amazon Basics UV Protection Camera Lens Filter - 67mm",
+      "display_name": "【多款式商品頁】Amazon Basics UV Protection Camera Lens Filter - 67mm",
+      "category": "electronic_8d0b97e1935894",
+      "category_id": "electronic_8d0b97e1935894",
+      "review_count": 20
+    },
+    {
+      "product_id": "B082HSLZMH",
+      "product_name": "waka 77mm MC UV Filter - Ultra Slim 16 Layers Multi Coated Ultraviolet Protection Lens Filter for Canon Nikon Sony DSLR Camera Lens",
+      "display_name": "【多款式商品頁】waka 77mm MC UV Filter - Ultra Slim 16 Layers Multi Coated Ultraviolet Protection Lens Filter for Canon Nikon Sony DSLR Camera Lens",
+      "category": "electronic_8d0b97e1935894",
+      "category_id": "electronic_8d0b97e1935894",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09MH11HB7",
+      "product_name": "Verbatim CD-RW 700MB 2X-12X Rewritable Media Disc - 10 Pack Slim Case",
+      "display_name": "【多款式商品頁】Verbatim CD-RW 700MB 2X-12X Rewritable Media Disc - 10 Pack Slim Case",
+      "category": "electronic_5f326b09eb331c",
+      "category_id": "electronic_5f326b09eb331c",
+      "review_count": 20
+    },
+    {
+      "product_id": "B000067G0N",
+      "product_name": "Memorex 32020022409 8x-12x CD-RW Media (5-Pack with Slim Jewel Cases)",
+      "display_name": "Memorex 32020022409 8x-12x CD-RW Media (5-Pack with Slim Jewel Cases)",
+      "category": "electronic_5f326b09eb331c",
+      "category_id": "electronic_5f326b09eb331c",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07JZM8RXD",
+      "product_name": "Kenko Macro Automatic Extension Tube Set DG for Olympus & Panasonic Micro Four Thirds",
+      "display_name": "【多款式商品頁】Kenko Macro Automatic Extension Tube Set DG for Olympus & Panasonic Micro Four Thirds",
+      "category": "electronic_0969572af039d9",
+      "category_id": "electronic_0969572af039d9",
+      "review_count": 20
+    },
+    {
+      "product_id": "B075XL16DN",
+      "product_name": "JJC EF & EF-S Mount Auto Focus Extension Tube Set for Canon EOS 90D 80D 70D 60D 77D Rebel T6 T7 T5 T8i T7i T6i T6s T5i T4i SL3 SL2 EOS 6D Mark II 7D Mark II 5D Mark IV III 5Ds R 1Dx Mark III and More",
+      "display_name": "【多款式商品頁】JJC EF & EF-S Mount Auto Focus Extension Tube Set for Canon EOS 90D 80D 70D 60D 77D Rebel T6 T7 T5 T8i T7i T6i T6s T5i T4i SL3 SL2 EOS 6D Mark II 7D Mark II 5D Mark IV III 5Ds R 1Dx Mark III and More",
+      "category": "electronic_0969572af039d9",
+      "category_id": "electronic_0969572af039d9",
+      "review_count": 20
+    },
+    {
+      "product_id": "B0716DC44S",
+      "product_name": "LoveRPi Performance Heatsink Set for Raspberry Pi 3 B+",
+      "display_name": "【多款式商品頁】LoveRPi Performance Heatsink Set for Raspberry Pi 3 B+",
+      "category": "electronic_c5395485b3a3de",
+      "category_id": "electronic_c5395485b3a3de",
+      "review_count": 20
+    },
+    {
+      "product_id": "B083BJ5Z43",
+      "product_name": "Awxlumv Large Aluminum Heatsink 69 x 69 x 36mm / 2.71\" x2.71\" x 1.41\" Peltier Heat Sink Cooling 27 Fin Radiator GPU Backplate Heatsink for IC Module, PC Computer, Led, PCB",
+      "display_name": "【多款式商品頁】Awxlumv Large Aluminum Heatsink 69 x 69 x 36mm / 2.71\" x2.71\" x 1.41\" Peltier Heat Sink Cooling 27 Fin Radiator GPU Backplate Heatsink for IC Module, PC Computer, Led, PCB",
+      "category": "electronic_c5395485b3a3de",
+      "category_id": "electronic_c5395485b3a3de",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07X1WNSHW",
+      "product_name": "GAOAG 2 Pack 43mm Center Pinch Lens Cap for Fuji Fujifilm XF 35mm f2,XF 23mm f2,Canon EF-M 22mm f2,EF-M 32mm f1.4 and More Lenses with 43mm Filter Thread",
+      "display_name": "【多款式商品頁】GAOAG 2 Pack 43mm Center Pinch Lens Cap for Fuji Fujifilm XF 35mm f2,XF 23mm f2,Canon EF-M 22mm f2,EF-M 32mm f1.4 and More Lenses with 43mm Filter Thread",
+      "category": "electronic_17f78540985f6c",
+      "category_id": "electronic_17f78540985f6c",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07JR5Z472",
+      "product_name": "62mm Snap-On Center-Pinch Lens Cap, Extra Strong Springs, Camera Lens Cover, Made from 100% Recycled Plastic - Compatible with Nikon, Canon, Sony & Other DSLR Cameras",
+      "display_name": "【多款式商品頁】62mm Snap-On Center-Pinch Lens Cap, Extra Strong Springs, Camera Lens Cover, Made from 100% Recycled Plastic - Compatible with Nikon, Canon, Sony & Other DSLR Cameras",
+      "category": "electronic_17f78540985f6c",
+      "category_id": "electronic_17f78540985f6c",
+      "review_count": 20
+    },
+    {
+      "product_id": "B08JQN7PBD",
+      "product_name": "AIYUNNI Thermal Pad, 100x100x3mm Highly Efficient Thermal Conductivity 6.0 W/mK, Insulated Heat Resistant High Temperature Resistant Silicone Thermal Pad for IC SSD CPU GPU Heat Sink LED Cooling",
+      "display_name": "【多款式商品頁】AIYUNNI Thermal Pad, 100x100x3mm Highly Efficient Thermal Conductivity 6.0 W/mK, Insulated Heat Resistant High Temperature Resistant Silicone Thermal Pad for IC SSD CPU GPU Heat Sink LED Cooling",
+      "category": "electronic_584efc0d4a61db",
+      "category_id": "electronic_584efc0d4a61db",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07P1156F1",
+      "product_name": "Wathai Off-White 100x100x2.5mm 2.5mm Cooling Silicone Pad Thermal Conductivity 1.5 W/mk Thermal pad for GPU CPU PS3 PS2 Xbox Heatsink",
+      "display_name": "【多款式商品頁】Wathai Off-White 100x100x2.5mm 2.5mm Cooling Silicone Pad Thermal Conductivity 1.5 W/mk Thermal pad for GPU CPU PS3 PS2 Xbox Heatsink",
+      "category": "electronic_584efc0d4a61db",
+      "category_id": "electronic_584efc0d4a61db",
+      "review_count": 20
+    },
+    {
+      "product_id": "B00009X3UA",
+      "product_name": "Polaris SPD100 Digital Exposure Meter",
+      "display_name": "Polaris SPD100 Digital Exposure Meter",
+      "category": "electronic_0be4695adb3418",
+      "category_id": "electronic_0be4695adb3418",
+      "review_count": 20
+    },
+    {
+      "product_id": "B095719PKT",
+      "product_name": "Extech LT300 Light Meter",
+      "display_name": "【多款式商品頁】Extech LT300 Light Meter",
+      "category": "electronic_0be4695adb3418",
+      "category_id": "electronic_0be4695adb3418",
+      "review_count": 20
+    },
+    {
+      "product_id": "B07Q4M4HKK",
+      "product_name": "Fotasy Dedicated Bayonet Lens Hood for Nikon Auto Focus-S DX NIKKOR18-55mm f/3.5-5.6G VR II Lens, Replaces Nikon HB-69",
+      "display_name": "【多款式商品頁】Fotasy Dedicated Bayonet Lens Hood for Nikon Auto Focus-S DX NIKKOR18-55mm f/3.5-5.6G VR II Lens, Replaces Nikon HB-69",
+      "category": "electronic_740c685b3ca36c",
+      "category_id": "electronic_740c685b3ca36c",
+      "review_count": 20
+    },
+    {
+      "product_id": "B09JF3BSTW",
+      "product_name": "Canon EW-63C Lens Hood For EF-S 18-55mm f/3.5-5.6 IS STM Lens",
+      "display_name": "【多款式商品頁】Canon EW-63C Lens Hood For EF-S 18-55mm f/3.5-5.6 IS STM Lens",
+      "category": "electronic_740c685b3ca36c",
+      "category_id": "electronic_740c685b3ca36c",
+      "review_count": 20
     }
   ],
   "reviews": [],
@@ -4855,17 +6199,3886 @@ window.SITE_DATA = {
           ]
         }
       ]
+    },
+    {
+      "key": "electronic_aa7582e061abda",
+      "label": "貼耳式耳機",
+      "category_id": "electronic_aa7582e061abda",
+      "category_name": "貼耳式耳機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "sound",
+          "aspect": "sound",
+          "label": "音質",
+          "aliases": [
+            "sound",
+            "音質"
+          ]
+        },
+        {
+          "key": "battery",
+          "aspect": "battery",
+          "label": "續航",
+          "aliases": [
+            "battery",
+            "續航"
+          ]
+        },
+        {
+          "key": "comfort",
+          "aspect": "comfort",
+          "label": "舒適度",
+          "aliases": [
+            "comfort",
+            "舒適度"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_9b57d72bcf9d01",
+      "label": "單板電腦",
+      "category_id": "electronic_9b57d72bcf9d01",
+      "category_name": "單板電腦",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_a17b6985607f44",
+      "label": "單眼相機鏡頭",
+      "category_id": "electronic_a17b6985607f44",
+      "category_name": "單眼相機鏡頭",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_3aaf31e151a483",
+      "label": "居家警報系統",
+      "category_id": "electronic_3aaf31e151a483",
+      "category_name": "居家警報系統",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_f7b54822e942c7",
+      "label": "投影布幕",
+      "category_id": "electronic_f7b54822e942c7",
+      "category_name": "投影布幕",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_cd1b93b65270e4",
+      "label": "GPS運動錶",
+      "category_id": "electronic_cd1b93b65270e4",
+      "category_name": "GPS運動錶",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_bffe1b0c0da28a",
+      "label": "車用重低音單體",
+      "category_id": "electronic_bffe1b0c0da28a",
+      "category_name": "車用重低音單體",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_4bab867f084749",
+      "label": "家用功率擴大機",
+      "category_id": "electronic_4bab867f084749",
+      "category_name": "家用功率擴大機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_2745b5f0e55fff",
+      "label": "短波收音機",
+      "category_id": "electronic_2745b5f0e55fff",
+      "category_name": "短波收音機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_0f77532f177acf",
+      "label": "耳機擴大機",
+      "category_id": "electronic_0f77532f177acf",
+      "category_name": "耳機擴大機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_f24324476dd50f",
+      "label": "桌上型電腦主機",
+      "category_id": "electronic_f24324476dd50f",
+      "category_name": "桌上型電腦主機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_492c2e83618c86",
+      "label": "攝影三腳架",
+      "category_id": "electronic_492c2e83618c86",
+      "category_name": "攝影三腳架",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_44b3cd07b67421",
+      "label": "動作偵測警報器",
+      "category_id": "electronic_44b3cd07b67421",
+      "category_name": "動作偵測警報器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_dc851d96c83ed5",
+      "label": "家用DVD播放機",
+      "category_id": "electronic_dc851d96c83ed5",
+      "category_name": "家用DVD播放機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_aa16f27bb1a6a1",
+      "label": "雷達測速偵測器",
+      "category_id": "electronic_aa16f27bb1a6a1",
+      "category_name": "雷達測速偵測器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_76e6b751af2138",
+      "label": "戶外喇叭",
+      "category_id": "electronic_76e6b751af2138",
+      "category_name": "戶外喇叭",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_3c24c1e9aaee13",
+      "label": "卡式錄放音機",
+      "category_id": "electronic_3c24c1e9aaee13",
+      "category_name": "卡式錄放音機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_0c82c3b750c3d0",
+      "label": "耳機替換耳墊",
+      "category_id": "electronic_0c82c3b750c3d0",
+      "category_name": "耳機替換耳墊",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_57837f6a1c465c",
+      "label": "SD記憶卡",
+      "category_id": "electronic_57837f6a1c465c",
+      "category_name": "SD記憶卡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_f8539cbea00b1d",
+      "label": "單筒望遠鏡",
+      "category_id": "electronic_f8539cbea00b1d",
+      "category_name": "單筒望遠鏡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_6c29c4340df1f2",
+      "label": "背投電視替換燈泡",
+      "category_id": "electronic_6c29c4340df1f2",
+      "category_name": "背投電視替換燈泡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_7150e63dbb6739",
+      "label": "浴室收音機",
+      "category_id": "electronic_7150e63dbb6739",
+      "category_name": "浴室收音機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_792b823ae29b5e",
+      "label": "可攜式電視",
+      "category_id": "electronic_792b823ae29b5e",
+      "category_name": "可攜式電視",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_bd2849d9b8220e",
+      "label": "CPU空冷散熱器",
+      "category_id": "electronic_bd2849d9b8220e",
+      "category_name": "CPU空冷散熱器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_ca915c22386653",
+      "label": "USB數位顯微鏡",
+      "category_id": "electronic_ca915c22386653",
+      "category_name": "USB數位顯微鏡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_c7cb2701f04c73",
+      "label": "前級擴大機",
+      "category_id": "electronic_c7cb2701f04c73",
+      "category_name": "前級擴大機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_3ce0c313d8faf7",
+      "label": "藍牙音訊發射器",
+      "category_id": "electronic_3ce0c313d8faf7",
+      "category_name": "藍牙音訊發射器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_c84a218ed88ae2",
+      "label": "迷你電腦",
+      "category_id": "electronic_c84a218ed88ae2",
+      "category_name": "迷你電腦",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_2d951822fe5ed7",
+      "label": "無反光鏡相機",
+      "category_id": "electronic_2d951822fe5ed7",
+      "category_name": "無反光鏡相機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_1d94f9b32c137a",
+      "label": "一體式水冷散熱器",
+      "category_id": "electronic_1d94f9b32c137a",
+      "category_name": "一體式水冷散熱器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_3c110719edf2a0",
+      "label": "攝影柔光箱",
+      "category_id": "electronic_3c110719edf2a0",
+      "category_name": "攝影柔光箱",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_10b5c7dedcb573",
+      "label": "內接傳統硬碟",
+      "category_id": "electronic_10b5c7dedcb573",
+      "category_name": "內接傳統硬碟",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_6336e4ec72c4ec",
+      "label": "攝影底片",
+      "category_id": "electronic_6336e4ec72c4ec",
+      "category_name": "攝影底片",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_de3c5382aa0ed4",
+      "label": "Mesh無線網路系統",
+      "category_id": "electronic_de3c5382aa0ed4",
+      "category_name": "Mesh無線網路系統",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_2aed8d66c81de9",
+      "label": "內接網路卡",
+      "category_id": "electronic_2aed8d66c81de9",
+      "category_name": "內接網路卡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_74a0aebab2ad27",
+      "label": "無線基地台AP",
+      "category_id": "electronic_74a0aebab2ad27",
+      "category_name": "無線基地台AP",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_22ad2ad3004e05",
+      "label": "PCIe USB擴充卡",
+      "category_id": "electronic_22ad2ad3004e05",
+      "category_name": "PCIe USB擴充卡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_11b8e3f833033b",
+      "label": "數字鍵盤",
+      "category_id": "electronic_11b8e3f833033b",
+      "category_name": "數字鍵盤",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_f66056f2b7286b",
+      "label": "觸控筆",
+      "category_id": "electronic_f66056f2b7286b",
+      "category_name": "觸控筆",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_f8cbe2d3c9fec4",
+      "label": "軌跡球滑鼠",
+      "category_id": "electronic_f8cbe2d3c9fec4",
+      "category_name": "軌跡球滑鼠",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_56226c20c50ad7",
+      "label": "列印伺服器",
+      "category_id": "electronic_56226c20c50ad7",
+      "category_name": "列印伺服器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_db1b1bc4ebf434",
+      "label": "CompactFlash記憶卡",
+      "category_id": "electronic_db1b1bc4ebf434",
+      "category_name": "CompactFlash記憶卡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_a2fe44aabe4e7f",
+      "label": "魚探機",
+      "category_id": "electronic_a2fe44aabe4e7f",
+      "category_name": "魚探機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_59aec3e6d63a14",
+      "label": "電力線網路轉接器",
+      "category_id": "electronic_59aec3e6d63a14",
+      "category_name": "電力線網路轉接器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_22cd11ce53069e",
+      "label": "落地式喇叭",
+      "category_id": "electronic_22cd11ce53069e",
+      "category_name": "落地式喇叭",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_262f0de86da014",
+      "label": "GPS定位追蹤器",
+      "category_id": "electronic_262f0de86da014",
+      "category_name": "GPS定位追蹤器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_9a2dd26783f90c",
+      "label": "生物光學顯微鏡",
+      "category_id": "electronic_9a2dd26783f90c",
+      "category_name": "生物光學顯微鏡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_797e68c888ff6f",
+      "label": "3D眼鏡",
+      "category_id": "electronic_797e68c888ff6f",
+      "category_name": "3D眼鏡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_796180c04dccea",
+      "label": "AA／AAA充電電池充電器",
+      "category_id": "electronic_796180c04dccea",
+      "category_name": "AA／AAA充電電池充電器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_ff5f2a66e718ea",
+      "label": "防突波保護器",
+      "category_id": "electronic_ff5f2a66e718ea",
+      "category_name": "防突波保護器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_eb8309908bd95a",
+      "label": "閱讀燈",
+      "category_id": "electronic_eb8309908bd95a",
+      "category_name": "閱讀燈",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_7bfa3abdaab45e",
+      "label": "一體式電腦",
+      "category_id": "electronic_7bfa3abdaab45e",
+      "category_name": "一體式電腦",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_2abc745695cea0",
+      "label": "中置喇叭",
+      "category_id": "electronic_2abc745695cea0",
+      "category_name": "中置喇叭",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_92a3fa79bc3153",
+      "label": "相機熱靴閃光燈",
+      "category_id": "electronic_92a3fa79bc3153",
+      "category_name": "相機熱靴閃光燈",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_b3654ae19d5327",
+      "label": "二合一翻轉筆電",
+      "category_id": "electronic_b3654ae19d5327",
+      "category_name": "二合一翻轉筆電",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_a6d623ee84da22",
+      "label": "網路收音機",
+      "category_id": "electronic_a6d623ee84da22",
+      "category_name": "網路收音機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_beb338dc513d6f",
+      "label": "商品攝影棚燈箱",
+      "category_id": "electronic_beb338dc513d6f",
+      "category_name": "商品攝影棚燈箱",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_e37994ea57758b",
+      "label": "USB電視調諧器",
+      "category_id": "electronic_e37994ea57758b",
+      "category_name": "USB電視調諧器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_0a12eaefbb8895",
+      "label": "攝影滑軌",
+      "category_id": "electronic_0a12eaefbb8895",
+      "category_name": "攝影滑軌",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_e8f9ba3aa0a9c3",
+      "label": "電腦吸塵器",
+      "category_id": "electronic_e8f9ba3aa0a9c3",
+      "category_name": "電腦吸塵器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_d1d82f233ede88",
+      "label": "攝影三腳架雲台",
+      "category_id": "electronic_d1d82f233ede88",
+      "category_name": "攝影三腳架雲台",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_3b363fb125c8f2",
+      "label": "USB風扇",
+      "category_id": "electronic_3b363fb125c8f2",
+      "category_name": "USB風扇",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_7c0ab986764922",
+      "label": "攝影單腳架",
+      "category_id": "electronic_7c0ab986764922",
+      "category_name": "攝影單腳架",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_cc45a009c20b37",
+      "label": "硬碟外接盒",
+      "category_id": "electronic_cc45a009c20b37",
+      "category_name": "硬碟外接盒",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_b1ea5ab88a2fb0",
+      "label": "螢幕支臂",
+      "category_id": "electronic_b1ea5ab88a2fb0",
+      "category_name": "螢幕支臂",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_0c4e5366312b89",
+      "label": "巴羅增倍鏡",
+      "category_id": "electronic_0c4e5366312b89",
+      "category_name": "巴羅增倍鏡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_d4e95406e2c0b7",
+      "label": "一次性底片相機",
+      "category_id": "electronic_d4e95406e2c0b7",
+      "category_name": "一次性底片相機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_e57001ecba7226",
+      "label": "電腦通話耳麥",
+      "category_id": "electronic_e57001ecba7226",
+      "category_name": "電腦通話耳麥",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_df0648ec5424e3",
+      "label": "攝影固定夾具",
+      "category_id": "electronic_df0648ec5424e3",
+      "category_name": "攝影固定夾具",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_5dd3dafdeeb308",
+      "label": "電動除塵吹風機",
+      "category_id": "electronic_5dd3dafdeeb308",
+      "category_name": "電動除塵吹風機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_96db16e6762d24",
+      "label": "相機快門遙控器",
+      "category_id": "electronic_96db16e6762d24",
+      "category_name": "相機快門遙控器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_10e0a3f06f212a",
+      "label": "顯示卡散熱器",
+      "category_id": "electronic_10e0a3f06f212a",
+      "category_name": "顯示卡散熱器",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_e3746cf26ce4f0",
+      "label": "減光濾鏡ND",
+      "category_id": "electronic_e3746cf26ce4f0",
+      "category_name": "減光濾鏡ND",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_7da305b8fe3f90",
+      "label": "USB軟碟機",
+      "category_id": "electronic_7da305b8fe3f90",
+      "category_name": "USB軟碟機",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_5226e44b68050a",
+      "label": "偏光濾鏡CPL",
+      "category_id": "electronic_5226e44b68050a",
+      "category_name": "偏光濾鏡CPL",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_4232746b2cafea",
+      "label": "電腦機殼風扇",
+      "category_id": "electronic_4232746b2cafea",
+      "category_name": "電腦機殼風扇",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_8d0b97e1935894",
+      "label": "UV保護濾鏡",
+      "category_id": "electronic_8d0b97e1935894",
+      "category_name": "UV保護濾鏡",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_5f326b09eb331c",
+      "label": "CD-RW可複寫光碟",
+      "category_id": "electronic_5f326b09eb331c",
+      "category_name": "CD-RW可複寫光碟",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_0969572af039d9",
+      "label": "微距接寫環",
+      "category_id": "electronic_0969572af039d9",
+      "category_name": "微距接寫環",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_c5395485b3a3de",
+      "label": "被動散熱片",
+      "category_id": "electronic_c5395485b3a3de",
+      "category_name": "被動散熱片",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_17f78540985f6c",
+      "label": "相機鏡頭蓋",
+      "category_id": "electronic_17f78540985f6c",
+      "category_name": "相機鏡頭蓋",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_584efc0d4a61db",
+      "label": "導熱墊片",
+      "category_id": "electronic_584efc0d4a61db",
+      "category_name": "導熱墊片",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_0be4695adb3418",
+      "label": "光照測量儀",
+      "category_id": "electronic_0be4695adb3418",
+      "category_name": "光照測量儀",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic_740c685b3ca36c",
+      "label": "相機鏡頭遮光罩",
+      "category_id": "electronic_740c685b3ca36c",
+      "category_name": "相機鏡頭遮光罩",
+      "note": "已接入分析程式輸出；AI初判仍需抽查。未確信結果保留複核，不以星等推導標籤。",
+      "aspects": [
+        {
+          "key": "performance",
+          "aspect": "performance",
+          "label": "功能表現",
+          "aliases": [
+            "performance",
+            "功能表現"
+          ]
+        },
+        {
+          "key": "durability",
+          "aspect": "durability",
+          "label": "品質耐用",
+          "aliases": [
+            "durability",
+            "品質耐用"
+          ]
+        },
+        {
+          "key": "ease",
+          "aspect": "ease",
+          "label": "使用便利",
+          "aliases": [
+            "ease",
+            "使用便利"
+          ]
+        },
+        {
+          "key": "value",
+          "aspect": "value",
+          "label": "價格價值",
+          "aliases": [
+            "value",
+            "價格價值"
+          ]
+        }
+      ]
     }
   ],
   "metadata": {
     "source": "Amazon Reviews 2023；含官方完整Electronics擷取批次及各組既有評論",
     "warning": "AI 分析可能誤判；本批包含未複核的AI初判，待複核與未提及不同。各商品評論數有限，不代表全部使用者。",
-    "reused_reviews": 3196,
-    "newly_analyzed_reviews": 4,
+    "reused_reviews": 4880,
+    "newly_analyzed_reviews": 1680,
     "preserved_reviewed_aspects": 15,
     "reviewed_model_disagreements": 3,
-    "analyzed_reviews": 3200,
-    "analyzed_products": 162,
+    "version": "Z",
+    "website_team_uploaded_through": "S",
+    "pending_upload_batches": [
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "new_product_variant_counts": {
+      "B08QW5WT92": 3,
+      "B0B17KRCJ1": 4,
+      "B0BJV6J7NS": 2,
+      "B0937GW8R9": 2,
+      "B07777GY34": 1,
+      "B0763MRVRG": 1,
+      "B0B784TWR4": 2,
+      "B01KJS55JS": 1,
+      "B09NWDSHT3": 1,
+      "B07G93MM6Y": 1,
+      "B0085JBI6S": 1,
+      "B0BN3QP4J8": 4,
+      "B00OT7HSBO": 1,
+      "B0B4682QQQ": 3,
+      "B01MZGMCF1": 4,
+      "B09CGC842P": 1,
+      "B074D5QYPN": 3,
+      "B007TYW68Y": 1,
+      "B00CRXZNXC": 1,
+      "B00IU24NI0": 1,
+      "B0044D1788": 1,
+      "B00N1RX7AE": 4,
+      "B0002EMY9Y": 1,
+      "B009CQKGSO": 1,
+      "B07FPB9SB1": 1,
+      "B009QV1GT8": 2,
+      "B0013IWYHU": 1,
+      "B07JW73MB2": 1,
+      "B08RK49MGH": 2,
+      "B08W3WBM5V": 3,
+      "B006PU81QE": 1,
+      "B07WLC2CPP": 2,
+      "B00BOGOT4M": 1,
+      "B081DPSTFJ": 3,
+      "B08PV9K4Q2": 2,
+      "B0BVB9MRK1": 3,
+      "B07W7WFT15": 4,
+      "B0047FCQL0": 1,
+      "B07S4KJV6W": 4,
+      "B0BY6CLBWM": 4,
+      "B01H5T2V9G": 7,
+      "B09BRBYNC7": 3,
+      "B094NDM6ZH": 2,
+      "B074WX654Z": 5,
+      "B07TT95HRL": 1,
+      "B0791YDCCF": 4,
+      "B09ZBJKPX1": 3,
+      "B082MLVXRR": 1,
+      "B00LJX4VUW": 1,
+      "B010VWH98M": 1,
+      "B01G6KC15E": 2,
+      "B08D7JGLXV": 4,
+      "B010053574": 1,
+      "B00JCT2XEQ": 1,
+      "B0BFCBMG7S": 4,
+      "B08FQTH839": 3,
+      "B09XD3YPDF": 4,
+      "B092D9S8SP": 4,
+      "B07Z9J861F": 2,
+      "B08NV82VDJ": 3,
+      "B0067HXDE0": 7,
+      "B00AOHDSQ2": 4,
+      "B004FLU32U": 1,
+      "B00006B938": 1,
+      "B015ILEN80": 7,
+      "B0023NVS1C": 8,
+      "B07TZP1SD3": 7,
+      "B0083UXMFO": 7,
+      "B015IYIFTU": 9,
+      "B082HSLZMH": 8,
+      "B09MH11HB7": 4,
+      "B000067G0N": 1,
+      "B07JZM8RXD": 3,
+      "B075XL16DN": 5,
+      "B0716DC44S": 3,
+      "B083BJ5Z43": 8,
+      "B07X1WNSHW": 7,
+      "B07JR5Z472": 8,
+      "B08JQN7PBD": 11,
+      "B07P1156F1": 7,
+      "B00009X3UA": 1,
+      "B095719PKT": 4,
+      "B07Q4M4HKK": 5,
+      "B09JF3BSTW": 3
+    },
+    "product_granularity": "按parent商品頁統計；多子款式樣本以【多款式商品頁】標示，商品標題為metadata主款，不代表每則評論均為主款型號",
+    "analyzed_reviews": 6560,
+    "analyzed_products": 330,
     "delivery_format": "product-shards-v1"
   },
   "product_files": {
@@ -5030,6 +10243,174 @@ window.SITE_DATA = {
     "B00XI4SMGO": "data/products/33985366f2c68e0f62bf3a27.js",
     "B0BC534ZG4": "data/products/d4ff1316413b8cbc39765a8c.js",
     "B07PL1YM6T": "data/products/bf74eb60f211ee4af551074c.js",
-    "B0BKVV246Q": "data/products/ccf9838df1dba93f1a768c27.js"
+    "B0BKVV246Q": "data/products/ccf9838df1dba93f1a768c27.js",
+    "B0787KLT56": "data/products/12113e33aa09a3721bb6c170.js",
+    "B078RGL8SB": "data/products/7ece78c35081ad697b79cc26.js",
+    "B07TN34PCN": "data/products/40091ee47031023dae4eb511.js",
+    "B00LPESRUK": "data/products/1386eb2177a2cc05c3ea087e.js",
+    "B00V8VMXFU": "data/products/aae0fd20b4efdc1a07a69774.js",
+    "B0064I7INO": "data/products/e30af437df779acbbac8de19.js",
+    "B0C2XMC1TT": "data/products/23a94c4b8d0e08a62abfa818.js",
+    "B0BT1TM3S2": "data/products/601aca1ca1c7a5c0dbe4158d.js",
+    "B08KHN8TPP": "data/products/022b391bfdf8dfe85b874630.js",
+    "B092JCDHKH": "data/products/5af885b0ca6b0fc67647a7b1.js",
+    "B0B5NTLY69": "data/products/0aabe55f49bd7bdad741482d.js",
+    "B084LN55B3": "data/products/a80bcf2f67e489fabc3e82a5.js",
+    "B0C21VGY5N": "data/products/53b30ae59a6d06d46150be9a.js",
+    "B078WC93V7": "data/products/f1f280cd4f7d6f96af4ad6bf.js",
+    "B00NB7Z7OI": "data/products/4586e4abe9325e7e4bb898df.js",
+    "B0C68QBKCS": "data/products/89ce6563f10b7253b2558d11.js",
+    "B01ARN28SQ": "data/products/615da5eec776840924d9425c.js",
+    "B0C41SYCS9": "data/products/38687cfe1cf02d6a754db1a6.js",
+    "B000KUCQXY": "data/products/23f2dc4933839da9e42aa40e.js",
+    "B07M5MHKRT": "data/products/83a8d3a2fc3122776d120f0a.js",
+    "B0C37QCPZD": "data/products/d06e8076cd8ee6c54a3dd3a0.js",
+    "B07ZS8JCZ9": "data/products/40385d08122071c0c4fe4775.js",
+    "B07HL5SDPQ": "data/products/f88cb1a8b5c000781e61b111.js",
+    "B07Y5XFPNW": "data/products/aef682b44953c9a9d1a6004d.js",
+    "B0B2WN8222": "data/products/d189e6229a1f372b5217e2b6.js",
+    "B09YLX1834": "data/products/cf3e1583ce0d94aec03ddb45.js",
+    "B00FFJ3QUC": "data/products/0a1b43632e3f4751299541e5.js",
+    "B09RMRS767": "data/products/637fddcd0b9e8e5376430d22.js",
+    "B00XI173IK": "data/products/983fb73da251eb9c45c1677b.js",
+    "B01C0B0RWC": "data/products/cd2fcad34ae77cd7a6040715.js",
+    "B0BHYBC8NM": "data/products/3d216d05d8eebbca2009d1a6.js",
+    "B08SRC7S69": "data/products/b5ea74f4ad54c6d067428862.js",
+    "B00XJK7F60": "data/products/38ddb5c60972f2bc5ce2519d.js",
+    "B0081I1UJS": "data/products/ffe1c3f9e7b841fd0a614254.js",
+    "B0BVCMW9DS": "data/products/bf2b4c1d388fba2cc378bdbe.js",
+    "B09GNLLS7B": "data/products/31cccc8cb9007d0353c74517.js",
+    "B009RUZ7TS": "data/products/e941bcdd36f5a03d00b7807f.js",
+    "B07WMB4XS4": "data/products/0b5614e494de789d1e62595d.js",
+    "B00X9SIN3Q": "data/products/672ed74a6f3b7c078423f14a.js",
+    "B01L6WJI26": "data/products/6305d4a4479ffa9cc0764f60.js",
+    "B003ISY34U": "data/products/3e065623837076eb8195a368.js",
+    "B0045DF81O": "data/products/f946da33c7ec4050e2672967.js",
+    "B074P4MG1Q": "data/products/86a5d12805dcfc1b106ec421.js",
+    "B00000DM9W": "data/products/2292e43b6863f78471d78831.js",
+    "B07JZF1KPJ": "data/products/bc09a70b93417847b646fd73.js",
+    "B08DZRRM2W": "data/products/55345ab4358455945e6c4b16.js",
+    "B002VKVZ1A": "data/products/18a96b9b0e2de7f954460c46.js",
+    "B00QCEWTAW": "data/products/dd4e75ad06c6a9bdbc6a54c7.js",
+    "B0C1WS4TPF": "data/products/509129e5386460da241c37f0.js",
+    "B0C39ZP5R8": "data/products/0aac8b620199aa150e92b955.js",
+    "B07SDGZ2NJ": "data/products/86182bc68b80a032cbf7c7c0.js",
+    "B07XNTHHBP": "data/products/d41f6eea799bedaceeffc4b6.js",
+    "B08LQ43914": "data/products/5bada274c806c0798abf7c3d.js",
+    "B072V5NXPY": "data/products/582cfe2dd7639d97d1ae0d92.js",
+    "B06XFT48Z2": "data/products/ae190e68b94b3e66e87df61b.js",
+    "B0BGKHJ22Z": "data/products/685f3d62eb8da4a349575506.js",
+    "B077PSDB4X": "data/products/1a42f91790c4115ed891246b.js",
+    "B01725JL8C": "data/products/bb88a33e47dada5417e0fcd8.js",
+    "B0C5LYQL9L": "data/products/bf14136fa6ea02176536d9a9.js",
+    "B0BYJHHV9C": "data/products/f35edc4afedff1e7355fd024.js",
+    "B01B6KE6IE": "data/products/8db4fa8ef56bfd3d75a6b41b.js",
+    "B00WUI45QU": "data/products/5ef1cbc882f3760f99cd2ed5.js",
+    "B08HKGXGML": "data/products/6ef913a918989cc520de556d.js",
+    "B01CL4CUI2": "data/products/0ce0eebe4aff6b6118aca3c4.js",
+    "B087XRCTLN": "data/products/2e47a1fa3beae223e59fd214.js",
+    "B0B92GNHPW": "data/products/5f882b06d461532881863fd7.js",
+    "B081J66FMF": "data/products/e39d21244430b4eae2949ee1.js",
+    "B0BLQHW3TH": "data/products/0e81a6ebd2faa243c1e353ac.js",
+    "B07W22QBH8": "data/products/3f0d531a8127197fcf941f8d.js",
+    "B073R52Y2H": "data/products/34b2ae926bbd5612048beb76.js",
+    "B016XYQ3WK": "data/products/a8860c6e22dad93add750c45.js",
+    "B09B36NSFN": "data/products/802f63a9a962d4294a09db6d.js",
+    "B00B6ZCNGM": "data/products/482eddf88bee13d0fce63e51.js",
+    "B007SJGGAE": "data/products/36de4f0d6a4d2ba5a3c733f6.js",
+    "B0060WDI5Q": "data/products/b3b5504698fad031e8b5aa23.js",
+    "B0BBR5W8QS": "data/products/04cd9f1fc738a652ffa43d64.js",
+    "B0BR3MLGZZ": "data/products/89fe6e9dd6ea72d9048dd2a4.js",
+    "B07JG1VFBX": "data/products/ea057652ebddffffc4d4b54c.js",
+    "B0C617749R": "data/products/aafd1bac4bdbd6b3d4abd31c.js",
+    "B093GFJXN5": "data/products/486528a9e21af2de4bce03b0.js",
+    "B09HJ4LVWP": "data/products/3e9f3f31f8fc5f6145b918e2.js",
+    "B000EUJ1PQ": "data/products/e5737fc63e0c30d8c51ca3ae.js",
+    "B009KYWL0O": "data/products/b9193c24ed0be4dec1d64766.js",
+    "B002N694A6": "data/products/4d10b9f8b079165221b1961b.js",
+    "B08QW5WT92": "data/products/6ed2f330a7c1fce58c86194e.js",
+    "B0B17KRCJ1": "data/products/87ba485395d4af1a80a6ab0a.js",
+    "B0BJV6J7NS": "data/products/fb25751493b500179c702f22.js",
+    "B0937GW8R9": "data/products/7075ff1a81392fbd0f0ecb26.js",
+    "B07777GY34": "data/products/19dda5e037f6a40494ac89e7.js",
+    "B0763MRVRG": "data/products/f0a3fec5a64e2e7f46babeda.js",
+    "B0B784TWR4": "data/products/2dd85ace11c7697b636a0dc5.js",
+    "B01KJS55JS": "data/products/b24686842cedf3cd8abb6009.js",
+    "B09NWDSHT3": "data/products/15a2adc67ee0b9d9e7592c4f.js",
+    "B07G93MM6Y": "data/products/0832e792ecff074142d33ea5.js",
+    "B0085JBI6S": "data/products/ed057104d09f145ca6dd9a20.js",
+    "B0BN3QP4J8": "data/products/e284b8797ed6ca167e3ad016.js",
+    "B00OT7HSBO": "data/products/29ddfe9c792cc4a01e3f6e68.js",
+    "B0B4682QQQ": "data/products/408efbb4f7784b00b0e0182d.js",
+    "B01MZGMCF1": "data/products/9adb5aa7a8fd2face3f5ffca.js",
+    "B09CGC842P": "data/products/94681df9d2289d5daa37a6cb.js",
+    "B074D5QYPN": "data/products/d262c73be5d8a61795daa7b0.js",
+    "B007TYW68Y": "data/products/9402a8bc81cb6f73e2730cc4.js",
+    "B00CRXZNXC": "data/products/d8c215b4bc7da11d0fc17559.js",
+    "B00IU24NI0": "data/products/817b007f5f7a788482977388.js",
+    "B0044D1788": "data/products/cf491a16d16e10f20c3a25ad.js",
+    "B00N1RX7AE": "data/products/662198b518cb16eb871136e7.js",
+    "B0002EMY9Y": "data/products/1400a6f838825a5394036542.js",
+    "B009CQKGSO": "data/products/4025676e646fa53ee0cac215.js",
+    "B07FPB9SB1": "data/products/663f3124cc4859c451321f59.js",
+    "B009QV1GT8": "data/products/9eb762a3304586e2d05726d3.js",
+    "B0013IWYHU": "data/products/73d05746a672fe1c7925719c.js",
+    "B07JW73MB2": "data/products/39488c745be4c67e2e4a5a39.js",
+    "B08RK49MGH": "data/products/6f5f63eccf1c8bcd84397429.js",
+    "B08W3WBM5V": "data/products/6c08d4ad31c022c65f758b67.js",
+    "B006PU81QE": "data/products/040fb7785ece6bcb94f70c74.js",
+    "B07WLC2CPP": "data/products/59903611b7d2c293e1ea83b4.js",
+    "B00BOGOT4M": "data/products/9add91925c2978fd224f4add.js",
+    "B081DPSTFJ": "data/products/91657f54d75dc0eccc22c505.js",
+    "B08PV9K4Q2": "data/products/82e1150a0c05f19a5a48e0fa.js",
+    "B0BVB9MRK1": "data/products/4c303efa9b141790fdd3b160.js",
+    "B07W7WFT15": "data/products/74a8eb78351386b86f930fb8.js",
+    "B0047FCQL0": "data/products/17052fbbbf52090fae78986f.js",
+    "B07S4KJV6W": "data/products/e90d5ff75fe9f61c89373086.js",
+    "B0BY6CLBWM": "data/products/1339d273644b44c7bb46ebfc.js",
+    "B01H5T2V9G": "data/products/9d1bb16adbc0322dcd9bd40e.js",
+    "B09BRBYNC7": "data/products/6121864b86ce1786f2012efa.js",
+    "B094NDM6ZH": "data/products/d1719fb68b05f520db0d7f0f.js",
+    "B074WX654Z": "data/products/a7a00706789acee35daa461e.js",
+    "B07TT95HRL": "data/products/94cd26bdfc7d1e67ba83005c.js",
+    "B0791YDCCF": "data/products/68cfb03402eb2ca93f2ffc2e.js",
+    "B09ZBJKPX1": "data/products/0548ea0cf8785b330eb7817f.js",
+    "B082MLVXRR": "data/products/68d6de9da875437f6d8e5740.js",
+    "B00LJX4VUW": "data/products/d0be0026d17e0872454a3a7a.js",
+    "B010VWH98M": "data/products/d8293339ba0fdf46b585cdf3.js",
+    "B01G6KC15E": "data/products/2dc61973895f77f3229605d0.js",
+    "B08D7JGLXV": "data/products/bb16a7c7d34e41322121bc70.js",
+    "B010053574": "data/products/b45afa3096104dd328c25db7.js",
+    "B00JCT2XEQ": "data/products/b0a196a42b68701241fc42d4.js",
+    "B0BFCBMG7S": "data/products/d24222539eacd772ded47957.js",
+    "B08FQTH839": "data/products/d1d4e453df7014b92a0f981f.js",
+    "B09XD3YPDF": "data/products/f3bf99c1dbd146c66b3606cd.js",
+    "B092D9S8SP": "data/products/67deba563ba7d4f5bcd00c21.js",
+    "B07Z9J861F": "data/products/52e3e2c6e453b068b0efb614.js",
+    "B08NV82VDJ": "data/products/3c0f14ec1d72ed21dcca2bb9.js",
+    "B0067HXDE0": "data/products/3f329b5189b7ac4d2783a398.js",
+    "B00AOHDSQ2": "data/products/5e0b717262fe9c95cd59ea69.js",
+    "B004FLU32U": "data/products/58ed560ba6f713c7670d9668.js",
+    "B00006B938": "data/products/8596109322d0de45d8c7d0aa.js",
+    "B015ILEN80": "data/products/2e812f820a9e4db67a5959a8.js",
+    "B0023NVS1C": "data/products/88f342d00d1f1683b1db7d20.js",
+    "B07TZP1SD3": "data/products/8d8b4fb874dc45486e367cd7.js",
+    "B0083UXMFO": "data/products/0fa3ddc1d4b31c1b4bb6deb1.js",
+    "B015IYIFTU": "data/products/dac253c5222f9aa04f190923.js",
+    "B082HSLZMH": "data/products/bb5f9225c7555906562492b6.js",
+    "B09MH11HB7": "data/products/16f65ca28ff5cd13b12be603.js",
+    "B000067G0N": "data/products/233f1146a3de3eefdd962953.js",
+    "B07JZM8RXD": "data/products/ec3b9cd5732d0931d0d7a6a2.js",
+    "B075XL16DN": "data/products/13734fdd4c025fc2f0c4858c.js",
+    "B0716DC44S": "data/products/0ad4f773140056380cac3f68.js",
+    "B083BJ5Z43": "data/products/3be7716f1ee654f127bbfeba.js",
+    "B07X1WNSHW": "data/products/5924fc8e0b8b5290c1180b48.js",
+    "B07JR5Z472": "data/products/125a8d3c7173c298340322df.js",
+    "B08JQN7PBD": "data/products/ebf7b4cb6f249c36d774ef65.js",
+    "B07P1156F1": "data/products/83b12841900d4e87afb32feb.js",
+    "B00009X3UA": "data/products/13a892d299d5bbf4f4f8e2e6.js",
+    "B095719PKT": "data/products/8bfab32bf9a848a1c7cc5197.js",
+    "B07Q4M4HKK": "data/products/d3d8cd1d79f230b30d830f22.js",
+    "B09JF3BSTW": "data/products/56bcd40d7c24a94440c1a502.js"
   }
 };
